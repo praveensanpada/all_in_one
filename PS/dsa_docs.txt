@@ -1,0 +1,256 @@
+🧩 1. Programming Foundations (Pre-DSA)
+🔸 Language Fundamentals:
+Variables & Data Types
+Input / Output
+Type Casting
+Operators (Arithmetic, Logical, Bitwise)
+Conditional Statements (if, else, switch)
+Loops (for, while, do-while)
+Functions & Recursion
+Arrays & Strings (1D, 2D)
+Pointers / References (C++ / Java specific)
+🔸 Object-Oriented Concepts (for modular DSA code):
+Classes & Objects
+Constructors / Destructors
+Inheritance
+Polymorphism
+Encapsulation
+Abstraction
+
+🧮 2. Mathematical & Logical Foundations
+Number Theory (GCD, LCM, Primes, Sieve)
+Modular Arithmetic (mod operations, modular inverse)
+Bit Manipulation (AND, OR, XOR, shifts, counting bits)
+Recurrence Relations
+Probability & Combinatorics (nCr, permutations)
+Logarithmic & Exponential Growth
+Mathematical Patterns in Problems
+
+⚙️ 3. Time and Space Complexity
+Asymptotic Analysis (Big O, Big Ω, Big Θ)
+Common Complexities: O(1), O(n), O(log n), O(n²), O(n log n)
+Best / Average / Worst Case
+Space Complexity
+Recursion Tree Method
+Master Theorem
+
+🧱 4. Data Structures — Core Concepts
+🔹 Arrays:
+Static / Dynamic Arrays
+Prefix Sum
+Sliding Window
+Two Pointers
+Kadane’s Algorithm
+Sorting (Bubble, Insertion, Selection, Merge, Quick, Heap, Counting, Radix)
+Searching (Linear, Binary, Exponential, Ternary)
+🔹 Strings:
+Character Arrays
+String Manipulation
+Palindromes
+Anagram Checks
+Substring, Subsequence
+String Matching (KMP, Rabin-Karp, Z-algorithm, Boyer-Moore)
+Pattern Searching
+Trie Introduction
+🔹 Linked Lists
+Singly, Doubly, Circular
+Insertion / Deletion / Traversal
+Reversal of Linked List
+Detect Loop (Floyd’s Cycle Detection)
+Merge Two Sorted Lists
+Intersection Point
+Flatten Linked Lists
+LRU Cache using LinkedList
+🔹 Stack
+Implementation using Array / Linked List
+Push, Pop, Peek
+Balanced Parentheses
+Infix → Postfix Conversion
+Next Greater / Smaller Element
+Stock Span Problem
+Min Stack
+🔹 Queue
+Implementation using Array / Linked List
+Circular Queue
+Deque (Double-ended Queue)
+Priority Queue (Min/Max Heap)
+Sliding Window Maximum
+Queue using Stack & Stack using Queue
+
+🌳 5. Trees
+Binary Tree Basics
+Binary Search Tree (BST)
+Tree Traversals (Inorder, Preorder, Postorder)
+Level Order Traversal (BFS)
+Height / Diameter of Tree
+Lowest Common Ancestor (LCA)
+Balanced Binary Trees (AVL, Red-Black)
+Segment Tree & Fenwick Tree (BIT)
+Trie (Prefix Tree)
+N-ary Trees
+Threaded Trees
+Heap (Min-Heap, Max-Heap, Heap Sort)
+
+🕸 6. Graphs
+Representation (Adjacency List, Matrix)
+BFS & DFS Traversals
+Connected Components
+Topological Sorting
+Shortest Path Algorithms:
+    Dijkstra
+    Bellman-Ford
+    Floyd-Warshall
+    A* Algorithm
+Minimum Spanning Tree:
+    Prim’s Algorithm
+    Kruskal’s Algorithm (Union-Find / DSU)
+Bridges & Articulation Points
+Strongly Connected Components (Kosaraju, Tarjan)
+Bipartite Graphs
+Graph Coloring
+Cycle Detection (Directed & Undirected)
+Disjoint Set Union (DSU / Union-Find)
+Network Flow (Ford-Fulkerson, Edmonds-Karp)
+
+🎯 7. Recursion & Backtracking
+Factorial, Fibonacci (base examples)
+Permutations & Combinations
+Subsets / Power Set Generation
+N-Queens Problem
+Sudoku Solver
+Rat in a Maze
+Word Search / Boggle Solver
+Combination Sum
+Backtracking with Pruning
+Recursion Tree Visualization
+
+⚖️ 8. Divide and Conquer
+Binary Search & Variants
+Merge Sort / Quick Sort
+Closest Pair of Points
+Median of Two Sorted Arrays
+Count Inversions
+Fast Exponentiation
+Matrix Multiplication (Strassen’s Algorithm)
+
+💡 9. Greedy Algorithms
+Activity Selection
+Fractional Knapsack
+Huffman Coding
+Job Sequencing
+Coin Change (Greedy)
+Interval Scheduling / Merge Intervals
+Kruskal’s & Prim’s (overlaps with Graphs)
+
+🔁 10. Dynamic Programming (DP)
+🔹 1D DP:
+Fibonacci
+Climbing Stairs
+Coin Change (Min Coins, Total Ways)
+House Robber
+Longest Increasing Subsequence (LIS)
+🔹 2D DP:
+Longest Common Subsequence (LCS)
+Longest Common Substring
+Edit Distance
+Matrix Chain Multiplication
+Knapsack (0/1, Unbounded)
+Subset Sum / Partition Equal Subset
+Min Path Sum / Unique Paths
+🔹 Advanced DP:
+Bitmask DP
+DP on Trees
+DP on Graphs (Bellman-Ford, Floyd-Warshall)
+DP with States (DP[i][j][k])
+Digit DP
+Game Theory DP
+
+🔐 11. Bit Manipulation (Advanced)
+Bitwise Operations
+Counting Set Bits
+Subsets using Bitmask
+Single Number (XOR trick)
+Power of Two check
+Bitmask DP
+Gray Code
+Trie + Bitmask combo (Maximum XOR pair)
+
+🧮 12. Searching & Sorting Patterns
+Binary Search Variants (lower_bound, upper_bound)
+Search in Rotated Sorted Array
+Aggressive Cows / Painters Partition (Binary Search on Answer)
+Quick Select
+Bucket Sort / Counting Sort
+External Sorting
+
+🧭 13. Sliding Window / Two Pointers
+Maximum Subarray Sum of Size K
+Longest Substring Without Repeating Characters
+Minimum Window Substring
+Trapping Rain Water
+3Sum / 4Sum Problems
+Container With Most Wate
+
+🧰 14. Hashing & Maps
+HashMap / HashSet Usage
+Frequency Counting
+Subarray with Given Sum
+Two Sum / Four Sum
+Longest Consecutive Sequence
+Group Anagrams
+Custom Hash Functions
+
+🧠 15. Advanced Topics
+Trie (Prefix Tree)
+Segment Tree / Fenwick Tree (BIT)
+Disjoint Set Union (Union-Find)
+KMP / Z Algorithm
+Rabin-Karp String Hashing
+Rolling Hash
+Heavy-Light Decomposition (HLD)
+Sparse Table (Range Queries)
+Mo’s Algorithm (Query Square Root Decomposition)
+
+🏗 16. System Design Related (Applied DSA)
+LRU / LFU Cache Design
+Hash Map Internals
+Search Autocomplete (Trie)
+Ranking System (Heap + Hash)
+Graphs in Recommendation Systems
+Top-K Queries (Min Heap)
+Prefix Sum / Fenwick in Analytics
+
+🚀 17. Competitive Programming Patterns
+Fast I/O
+Modular Arithmetic
+Binary Search on Answer
+Meet in the Middle
+Randomized Algorithms
+Bitmask Enumerations
+DP Optimization (Space / State Compression)
+
+🧩 18. Practice Topics by Difficulty
+🟢 Easy:
+Arrays, Strings, Linked List Basics
+Stack / Queue Implementation
+Simple Recursion
+Basic Sorting
+🟡 Medium:
+Binary Trees, BST
+Sliding Window
+Two Pointers
+Graph Traversals (BFS, DFS)
+Greedy & Basic DP
+🔴 Hard:
+Advanced DP (Knapsack, Subsequence Variants)
+Graph Algorithms (SCC, Shortest Path)
+Bitmask / Trie / Segment Tree
+Flow Networks
+DP on Trees / Digit DP
+
+🧾 19. Bonus — Interview & Real-World Prep
+Data Structure Implementation from scratch
+System Design + DSA hybrid questions
+Mock coding interviews
+Real-world examples (LRU Cache, URL shortener, Autocomplete, etc.)
+Competitive contests (Codeforces, LeetCode Weekly)

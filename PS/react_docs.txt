@@ -1,0 +1,260 @@
+🧭 1. Prerequisites (Before React)
+🔸 HTML / CSS:
+Semantic HTML
+CSS selectors, box model, flexbox, grid
+Responsive design (media queries)
+CSS animations / transitions
+🔸 JavaScript (ES6+):
+let / const, Arrow functions
+Destructuring (object, array)
+Spread / Rest operators
+Template literals
+Classes and Modules (import/export)
+Promises / async-await
+Array methods: map, filter, reduce, find, some, every
+Fetch API / Axios basics
+
+🚀 2. React Core Fundamentals
+🔹 React Basics:
+What is React? (Library, not framework)
+Virtual DOM & Reconciliation
+One-way data flow
+Declarative UI
+JSX (JavaScript + XML)
+🔹 Components:
+Functional Components
+Class Components
+Props (passing data parent → child)
+Component Composition
+Conditional Rendering (if, ternary, &&)
+Lists & Keys
+🔹 State Management:
+useState hook
+Updating state immutably
+Passing functions as props
+Controlled vs Uncontrolled Components
+🔹 Events & Forms:
+Handling events (onClick, onChange, etc.)
+Event bubbling & capturing
+Forms & Controlled Inputs
+Form submission handling
+🔁 3. React Hooks (Core Hooks)
+useState() – Manage local component state
+useEffect() – Handle side effects (data fetching, listeners)
+useContext() – Global context (lightweight global state)
+useRef() – DOM manipulation, preserving values
+useMemo() – Memoize computed values
+useCallback() – Memoize functions
+useReducer() – Alternative to complex state logic
+Concepts to Master:
+    Dependency arrays
+    Cleanup functions in useEffect
+    Avoiding re-renders using useCallback
+    Derived state patterns
+
+🧩 4. Component Architecture & Data Flow
+Parent → Child (props)
+Child → Parent (callbacks)
+Sibling → Sibling (via lifting state up or context)
+Component composition vs inheritance
+Prop drilling & how to avoid it
+Container vs Presentational components
+Higher-Order Components (HOCs)
+Render Props pattern
+
+🌐 5. Routing & Navigation
+React Router DOM (v6+):
+    <BrowserRouter>, <Routes>, <Route>
+    useNavigate, useParams, useLocation
+    Nested routes
+    Redirects & Protected Routes
+    Layout Routes
+    Query Params & URL State
+
+🔌 6. API Integration (Data Fetching)
+Fetch / Axios / React Query
+Handling loading & error states
+useEffect + async calls
+Pagination & Infinite Scroll
+Debouncing & Throttling
+Caching data with React Query
+Global API handlers & interceptors
+
+🧱 7. Styling in React
+Inline styles
+CSS Modules
+Styled-components / Emotion
+Tailwind CSS
+Material UI / Ant Design / Chakra UI
+Dynamic styling with props
+Dark mode toggling
+Responsive layouts
+
+🧠 8. Context API & Global State
+createContext() and useContext()
+Global store (theme, user, auth)
+Nested contexts & context composition
+Avoiding unnecessary re-renders
+
+⚙️ 9. Advanced Hooks
+Custom Hooks (useSomething()):
+    Encapsulate reusable logic
+    Example: useFetch, useToggle, useForm
+useLayoutEffect() vs useEffect()
+useImperativeHandle() with forwardRef()
+useId() for unique keys
+Hook rules (Rules of Hooks)
+
+🧰 10. Performance Optimization
+React.memo()
+Pure Components
+Lazy Loading & Code Splitting (React.lazy, Suspense)
+Dynamic Imports
+useMemo & useCallback deep usage
+Virtualization (react-window / react-virtualized)
+Bundle analysis (Webpack Analyzer, Vite stats)
+Debouncing expensive calls
+Avoiding unnecessary re-renders
+
+📦 11. State Management Libraries
+🔹 Redux (Traditional & Toolkit):
+Actions, Reducers, Store
+useSelector, useDispatch
+Middleware (Thunk, Saga)
+Redux Toolkit (RTK Query)
+Immutable updates
+Slice-based architecture
+🔹 Alternatives:
+Zustand
+Recoil
+Jotai
+Context + Reducer pattern
+
+💾 12. Persistence & Data Storage
+Local Storage, Session Storage
+Cookies (js-cookie, react-cookie)
+IndexedDB / LocalForage
+Persisted state with Redux Persist
+
+🔄 13. Forms (Advanced)
+Formik + Yup validation
+React Hook Form (RHF)
+Custom validation rules
+Dynamic forms
+Error handling UX
+
+🔒 14. Authentication & Authorization
+Login / Logout flows
+JWT-based authentication
+Protected Routes
+Role-based access
+Refresh token handling
+Persisting user session
+OAuth (Google, GitHub, Facebook login)
+
+🧠 15. Advanced React Patterns
+Compound Components pattern
+Controlled vs Uncontrolled
+Render Props pattern
+Higher Order Components (HOCs)
+State Reducer pattern
+Context + Reducer hybrid architecture
+Portal pattern (ReactDOM.createPortal)
+
+⚡ 16. Async & Concurrent Features
+Concurrent Rendering (React 18+)
+Suspense for Data Fetching
+useTransition() and useDeferredValue()
+Streaming SSR
+Automatic Batching
+
+🧪 17. Testing React Applications
+Unit Testing (Jest)
+Component Testing (React Testing Library)
+Snapshot Testing
+Mocking API calls
+End-to-End Testing (Cypress, Playwright)
+Coverage Reports
+
+🏗 18. Build & Deployment
+Create React App (CRA)
+Vite (for fast bundling)
+Webpack Basics
+Babel Transpilation
+Environment variables (.env)
+Production optimization (minify, tree-shaking)
+Build size analysis
+
+🌍 19. Advanced Topics
+Server-Side Rendering (SSR) with Next.js
+Static Site Generation (SSG)
+Incremental Static Regeneration (ISR)
+Hydration
+Progressive Web Apps (PWA)
+Service Workers & Caching
+WebSockets & Real-time Updates
+Micro Frontends architecture
+React Native basics
+
+🧩 20. TypeScript with React
+Typing Props & State
+Interfaces & Type Aliases
+Generics in Components
+Custom Hook typings
+useReducer with TypeScript
+Strict typing for Context
+Type-safe API calls (Axios + TS)
+
+🧭 21. UI & UX Enhancements
+Toasts & Notifications (react-toastify)
+Modals & Drawers
+Skeleton loaders
+Infinite Scrolling
+Drag and Drop (react-beautiful-dnd)
+Animations (Framer Motion, React Spring)
+
+🧰 22. Developer Tools & Ecosystem
+React Developer Tools
+Redux DevTools
+ESLint + Prettier setup
+Git Hooks (Husky, lint-staged)
+Storybook for component testing
+Chromatic for visual testing
+
+🔥 23. Real-World Patterns & Architecture
+Folder structure (atomic design / feature-based)
+Component-driven development
+Monorepo setup (Turborepo / NX)
+Multi-environment builds
+Code Splitting per route/module
+Error boundaries
+Custom Error Pages (404, 500)
+API layer abstraction
+Theme management (Context + MUI / Tailwind)
+
+🌈 24. React + Ecosystem Integrations
+React with REST APIs / GraphQL (Apollo, URQL)
+React with Firebase / Supabase
+React with AWS Amplify
+React with Socket.io
+React with WebRTC (Video/Audio)
+React with Map libraries (Leaflet, Mapbox, Google Maps)
+
+🧱 25. Project Ideas by Level
+🟢 Beginner:
+Counter App
+Todo List
+Weather App (API)
+Expense Tracker
+🟡 Intermediate:
+Authentication Dashboard
+E-commerce Store
+Chat Application (Socket.io)
+Movie Search (API + Pagination)
+Quiz App
+🔴 Advanced:
+Social Media Dashboard
+Real-time Analytics Dashboard
+Streaming App (YouTube clone)
+Project Management App (Trello clone)
+AI Chat Assistant (with RAG or OpenAI)

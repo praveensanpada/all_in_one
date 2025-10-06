@@ -1,0 +1,242 @@
+🧭 1. Database Fundamentals
+What is a Database Management System (DBMS)
+Difference between DBMS and RDBMS
+What is MySQL and its architecture
+Understanding Tables, Rows, Columns, and Schemas
+Primary Key and Foreign Key
+Database Normalization concept (1NF, 2NF, 3NF, BCNF)
+Understanding SQL vs NoSQL
+Relational model and constraints
+
+⚙️ 2. MySQL Architecture Overview
+MySQL server structure (client → server → storage engine)
+Connection manager and query cache
+SQL parser, optimizer, and executor layers
+Storage engines (InnoDB, MyISAM, MEMORY, etc.)
+Transaction management system
+Buffer pool and redo/undo logs
+
+🧱 3. Basic SQL Concepts
+Database creation and schema management
+Table design principles
+Understanding Data Definition Language (DDL)
+Data Manipulation Language (DML) basics
+Data Query Language (DQL) concepts
+Data Control Language (DCL) overview
+Transaction Control Language (TCL) overview
+Common SQL commands classification
+
+🧩 4. Data Types
+Numeric types (INT, DECIMAL, FLOAT, etc.)
+String types (CHAR, VARCHAR, TEXT, BLOB)
+Date and time types (DATE, TIME, DATETIME, TIMESTAMP)
+JSON data type (modern MySQL versions)
+ENUM and SET data types
+Choosing the correct data type for optimization
+
+🌐 5. Querying Basics
+Selecting data from tables
+Sorting results with ORDER BY
+Filtering data with WHERE and HAVING
+Pattern matching and wildcards
+DISTINCT and LIMIT concepts
+Basic aggregations (COUNT, SUM, AVG, MIN, MAX)
+Grouping data using GROUP BY
+
+🧮 6. Relationships and Joins
+One-to-One, One-to-Many, Many-to-Many relationships
+Primary and Foreign Key relationships
+Inner Join, Left Join, Right Join, and Full Join
+Self Joins and Cross Joins
+Nested Joins and multi-table queries
+Using Aliases for readability
+Join optimization best practices
+
+🧠 7. Advanced Querying Concepts
+Subqueries and correlated subqueries
+Derived tables
+Common Table Expressions (CTE)
+Window functions and analytical queries
+UNION vs UNION ALL
+EXISTS and NOT EXISTS
+Complex aggregations and group filtering
+Conditional queries (CASE, IF, NULLIF)
+
+🧰 8. Database Design Principles
+Identifying entities and attributes
+Entity-Relationship (ER) modeling
+Defining constraints (PRIMARY, UNIQUE, FOREIGN, CHECK, DEFAULT)
+Normalization and denormalization trade-offs
+Indexing strategies during design
+Partitioning large datasets logically
+
+🧾 9. Indexing
+What are indexes and how they work
+Clustered vs Non-clustered indexes
+B-Tree and Hash indexes
+Composite indexes (multi-column)
+Covering indexes and index-only scans
+Index selectivity and cardinality
+When not to use indexes
+Index maintenance and rebuilding strategies
+
+🔐 10. Constraints and Keys
+Primary Key and its uniqueness
+Foreign Key constraints and cascades
+Unique Key for data integrity
+Check constraints for validation
+Composite keys and multi-column keys
+NOT NULL and DEFAULT usage
+Referential integrity concepts
+
+⚙️ 11. Stored Routines
+Stored Procedures — purpose and lifecycle
+Stored Functions — return value logic
+Parameter types (IN, OUT, INOUT)
+Advantages and disadvantages of stored routines
+Error handling within procedures
+Version management of stored routines
+
+📦 12. Views
+What is a View and its benefits
+Simple vs complex views
+Updatable views
+Materialized views (conceptual overview)
+Security benefits of using views
+Query optimization using views
+
+🧭 13. Triggers and Events
+Definition and use-cases for Triggers
+Types of triggers (BEFORE, AFTER)
+Trigger lifecycle and order
+Scheduled events in MySQL
+Automating tasks with the Event Scheduler
+Difference between triggers and events
+
+🧮 14. Transactions
+What are transactions and ACID properties
+COMMIT and ROLLBACK concepts
+Transaction isolation levels (READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ, SERIALIZABLE)
+Dirty reads, non-repeatable reads, phantom reads
+InnoDB transaction logs and consistency
+Savepoints in transactions
+
+🧠 15. Query Optimization
+Query execution plan (EXPLAIN analysis)
+Cost-based optimization concepts
+Using indexes efficiently
+Reducing full table scans
+Avoiding SELECT *
+Query caching and buffer pool optimization
+Joins and subqueries optimization
+Temporary tables and sorting efficiency
+
+📊 16. Performance Tuning
+Server configuration parameters
+Query cache vs InnoDB buffer pool
+Disk I/O and memory optimization
+Connection pool optimization
+Slow query log analysis
+Using profiling tools (MySQLTuner, Percona toolkit)
+Parallel query execution concepts
+Caching layers (Redis + MySQL hybrid)
+
+🧾 17. Backup and Recovery
+Logical backups (mysqldump, MySQL Shell)
+Physical backups (Percona XtraBackup)
+Incremental and differential backups
+Point-in-time recovery
+Restoring specific databases or tables
+Backup strategies for production environments
+
+⚡ 18. Security Management
+User roles and privileges
+GRANT, REVOKE, and role-based access
+Password encryption and user authentication
+Protecting against SQL injection
+Securing data with SSL/TLS
+Database firewall and IP whitelisting
+Row-level security concepts
+
+📦 19. Partitioning and Sharding
+Table partitioning (RANGE, HASH, LIST, KEY)
+Horizontal vs vertical partitioning
+Sharding concept for distributed databases
+Partition pruning and optimization
+Data locality and indexing in partitions
+Managing large-scale datasets efficiently
+
+🌍 20. Replication and High Availability
+Master-slave replication
+Synchronous vs asynchronous replication
+Semi-synchronous replication
+Multi-source replication
+Failover and switchover strategies
+Cluster management (MySQL Group Replication, InnoDB Cluster)
+Load balancing with replication
+
+🧩 21. MySQL Clustering and Scaling
+MySQL Cluster overview (NDB)
+Horizontal and vertical scaling
+Read replicas and scaling reads
+Write sharding strategies
+Handling large-scale traffic
+ProxySQL and HAProxy load distribution
+Multi-region replication setups
+
+🧠 22. Stored Data Optimization
+Schema optimization
+Using proper data types
+Reducing NULL and redundant fields
+Normalization vs Denormalization balance
+Archiving old data
+Partitioned tables for performance
+
+🧰 23. Advanced Topics
+JSON functions and virtual columns
+Dynamic queries and prepared statements
+Temporary tables vs CTEs
+Foreign key constraints on large datasets
+Query profiling tools
+Database versioning and migrations
+Handling schema evolution safely
+
+⚙️ 24. Integration & Ecosystem
+Connecting MySQL with backend frameworks (Node.js, Python, PHP)
+Connection pools
+ORM layers (Sequelize, TypeORM, Prisma, Hibernate)
+API and MySQL interaction patterns
+Data import/export formats (CSV, JSON)
+Syncing MySQL with NoSQL / analytics systems
+
+☁️ 25. Cloud, DevOps & Production Readiness
+Hosting MySQL in cloud (AWS RDS, GCP Cloud SQL, Azure DB)
+Automatic backups & failover
+Read replicas & autoscaling
+Monitoring with Grafana, Prometheus
+CI/CD for database migrations (Liquibase, Flyway)
+Schema versioning control in production
+
+🧾 26. Real-World Scenarios
+Designing multi-tenant databases
+Audit logging and change tracking
+Building analytics tables (OLAP concepts)
+Handling millions of rows efficiently
+Disaster recovery and replication lag monitoring
+Query optimization under heavy load
+
+📊 27. Advanced Analytics Concepts
+Window functions and rank operations
+Aggregate subqueries
+Time-series analysis
+Pivoting and unpivoting data
+Materialized query tables (conceptually)
+MySQL + BI tools integration
+
+🧠 28. Maintenance and Monitoring
+MySQL logs (error log, general log, slow query log)
+Performance Schema and sys schema usage
+Health checks for replication lag
+Analyzing locks and deadlocks
+Disk usage monitoring
+Automated alerts setup

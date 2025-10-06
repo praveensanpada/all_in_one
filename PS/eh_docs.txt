@@ -1,0 +1,246 @@
+🧭 1. Introduction to Ethical Hacking
+What is Ethical Hacking?
+Difference between Ethical Hacking, Penetration Testing, and Cybercrime
+Legal and ethical responsibilities of an ethical hacker
+Hacker types:
+    White Hat (Ethical)
+    Black Hat (Malicious)
+    Grey Hat (Hybrid)
+Key goals:
+    Identify vulnerabilities
+    Prevent breaches
+    Strengthen defenses
+Engagement rules: Authorization, Scope, Confidentiality
+
+⚙️ 2. Core Cybersecurity Fundamentals
+CIA Triad (Confidentiality, Integrity, Availability)
+Attack surface and threat modeling
+Common attack vectors:
+    Network
+    Web
+    System
+    Wireless
+    Social Engineering
+Vulnerability vs exploit vs payload
+Cyber kill chain stages (Recon → Exploit → Access → Exfiltration)
+Understanding penetration testing methodology
+
+🌐 3. Networking Essentials for Ethical Hackers
+OSI & TCP/IP Models
+IP addressing, subnetting, DNS, DHCP
+Network devices (routers, switches, firewalls)
+Common ports & services (HTTP, FTP, SSH, SMTP, etc.)
+Packet structure and communication flow
+Network mapping and topology basics
+VPNs, proxies, and tunneling (conceptually)
+
+🔐 4. Operating Systems & File Systems
+Windows architecture and security model
+Linux fundamentals for hackers:
+    Permissions, users, groups
+    Shell commands, cron jobs, and services
+File systems and access control lists (ACLs)
+Registry and process management
+OS logging and auditing mechanisms
+System hardening and privilege levels
+
+💾 5. Information Gathering (Reconnaissance)
+Purpose: collect target information without detection
+Passive reconnaissance:
+    WHOIS lookup
+    DNS enumeration
+    Google Dorking
+    Social media profiling (OSINT)
+Active reconnaissance:
+    Network scanning
+    Port scanning
+    Banner grabbing
+    Service enumeration
+Tools (conceptually): Nmap, Shodan, Maltego, Recon-ng
+Footprinting techniques and countermeasures
+
+🧠 6. Scanning & Enumeration
+Discovering live hosts and open ports
+Identifying OS and service versions
+SNMP, SMB, and LDAP enumeration
+Vulnerability scanning concepts
+Network mapping and topology creation
+Tools (conceptually): Nmap, Nessus, OpenVAS, Nikto
+Avoiding IDS/IPS detection during scans
+
+💣 7. Vulnerability Analysis
+Vulnerability vs Exploit
+Vulnerability databases:
+    CVE (Common Vulnerabilities and Exposures)
+    NVD (National Vulnerability Database)
+    Exploit-DB
+Manual vs automated vulnerability analysis
+Risk ranking (CVSS scoring system)
+Patch management & misconfiguration identification
+Concept of exploit chains and chaining vulnerabilities
+
+⚡ 8. System Hacking (Gaining Access)
+Password attacks:
+    Brute force, dictionary, hybrid attacks
+    Credential stuffing and rainbow tables
+Privilege escalation:
+    Windows (token manipulation, DLL hijacking)
+    Linux (SUID/GUID abuse, kernel exploits)
+Keylogging, screen capture, persistence methods
+Backdoors and rootkits (conceptual)
+Clearing tracks (log tampering and antiforensics)
+
+🧩 9. Malware & Payload Concepts
+Malware categories: virus, worm, trojan, spyware, ransomware
+Payloads: bind vs reverse shell
+Exploits and shellcode
+Command-and-Control (C2) communication concept
+Obfuscation and encryption in malware
+Antivirus evasion techniques (theory only)
+Sandboxing and detection bypass overview
+
+🌐 10. Web Application Hacking
+OWASP Top 10 vulnerabilities:
+    Injection (SQL, NoSQL, OS Command)
+    Broken Authentication
+    Sensitive Data Exposure
+    XXE (XML External Entities)
+    Broken Access Control
+    Security Misconfiguration
+    XSS (Cross-Site Scripting)
+    Insecure Deserialization
+    Using Vulnerable Components
+    Insufficient Logging & Monitoring
+HTTP request/response structure
+Session hijacking and cookie manipulation
+API exploitation (conceptually)
+Web proxy tools: Burp Suite, OWASP ZAP (conceptually)
+
+🧠 11. Wireless Network Hacking
+Wireless standards: WEP, WPA, WPA2, WPA3
+SSID and MAC spoofing concepts
+Packet sniffing and deauthentication attacks
+Rogue Access Points (Evil Twin)
+WPS attacks and brute-forcing
+Defenses: WPA3, EAP-TLS, strong passphrases
+
+📲 12. Mobile Application Security
+Android and iOS architecture overview
+APK reverse engineering and code analysis (conceptually)
+Common mobile vulnerabilities:
+    Insecure data storage
+    Improper platform usage
+    Insecure communication
+Mobile penetration testing methodology
+Device security (rooting/jailbreaking risks)
+
+⚙️ 13. Social Engineering Attacks
+Exploiting human psychology rather than systems
+Attack types:
+    Phishing (email, SMS, voice)
+    Pretexting
+    Baiting
+    Tailgating
+Social engineering lifecycle
+OSINT for social engineering
+Defense mechanisms: training, awareness, phishing simulation
+
+💻 14. Network & Sniffing Attacks
+Packet sniffing and network capture (conceptual)
+ARP spoofing and MAC flooding
+MITM (Man-in-the-Middle) attacks
+DNS poisoning and spoofing
+Session hijacking and replay attacks
+Network segmentation as a defense
+Intrusion detection via signature & anomaly methods
+
+🧩 15. Post-Exploitation & Maintaining Access
+Establishing persistence (services, registry, cron jobs)
+Privilege escalation for deeper access
+Data exfiltration methods
+Pivoting and lateral movement
+Tunneling through compromised hosts
+Command & Control (C2) frameworks overview
+Anti-forensics and detection evasion
+
+⚡ 16. Exploitation Frameworks
+Concept of exploit automation
+Frameworks:
+    Metasploit Framework
+    Empire, Cobalt Strike (conceptually)
+    ExploitDB
+Payload selection, sessions, and handlers
+Exploit mitigation techniques
+
+🧱 17. Wireless, IoT & Cloud Hacking
+IoT architecture and attack surfaces
+Firmware extraction and reverse engineering (conceptually)
+Smart home device security
+Cloud misconfigurations and exploitation
+Container and API vulnerabilities
+Cloud identity exploitation (IAM privilege abuse)
+
+🔍 18. Cryptography & Password Cracking
+Hashing algorithms (MD5, SHA, bcrypt)
+Password storage mechanisms
+Rainbow tables and hash collisions
+Dictionary and hybrid attacks
+Offline vs online password cracking
+Salting and key stretching as defense
+Password management and MFA importance
+
+🧩 19. Red Teaming & Adversary Simulation
+Red vs Blue vs Purple Team roles
+Adversary simulation and MITRE ATT&CK framework
+Threat emulation and persistence tactics
+Social engineering campaigns
+Real-world scenario-based attack simulations
+Threat intelligence in Red Team operations
+
+💡 20. Reporting & Documentation
+Importance of professional reporting
+Components of a pen-test report:
+    Executive summary
+    Scope and methodology
+    Findings and risk ratings
+    Evidence and proof-of-concept
+    Remediation guidance
+Responsible disclosure and ethics
+Communicating technical findings to management
+
+🧠 21. Forensics & Countermeasures
+Digital forensics fundamentals
+Log analysis and event correlation
+Malware reverse-engineering (conceptually)
+Anti-forensics detection techniques
+Blue Team counter-strategies
+Post-incident hardening and patching
+
+⚙️ 22. Defensive Security Integration
+Combining ethical hacking with defense strategies
+Security awareness programs
+Red-Blue collaboration (Purple Teaming)
+Threat intelligence feedback loops
+Continuous vulnerability management
+Active defense concepts (honeypots, deception systems)
+
+🧰 23. Tools & Framework Ecosystem
+| Category               | Common Tools (Conceptual)               |
+| ---------------------- | --------------------------------------- |
+| **Reconnaissance**     | Maltego, Shodan, Recon-ng, theHarvester |
+| **Scanning**           | Nmap, Nessus, OpenVAS                   |
+| **Exploitation**       | Metasploit, Burp Suite, BeEF            |
+| **Wireless**           | Aircrack-ng, Kismet                     |
+| **Social Engineering** | SET (Social Engineer Toolkit)           |
+| **Post-Exploitation**  | Empire, Cobalt Strike                   |
+| **Forensics**          | Autopsy, Volatility                     |
+| **Reporting**          | Dradis, Serpico                         |
+
+📊 24. Certifications Roadmap (Optional Career Path)
+| Level            | Certification                     | Focus Area                             |
+| ---------------- | --------------------------------- | -------------------------------------- |
+| **Beginner**     | CompTIA Security+, EC-Council CEH | General security, ethical hacking      |
+| **Intermediate** | eJPT, OSCP                        | Practical penetration testing          |
+| **Advanced**     | OSCE, GPEN, LPT Master            | Red teaming, advanced exploits         |
+| **Specialized**  | CRTP, CRTE, eCPPT                 | Active Directory, privilege escalation |
+| **Managerial**   | CISSP, CISM                       | Governance and policy management       |

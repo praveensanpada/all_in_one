@@ -1,0 +1,477 @@
+# Master Interview Questions — Multi-Stack (Copy‑Paste Cheat Sheet)
+
+> Format: **code-editor style** Q&A blocks you can paste into VS Code. Each section is a self-contained file-style snippet. Answers are concise and practical.
+
+---
+
+## JavaScript (Core + Async)
+
+```js
+// 1) What is the difference between var, let, and const?
+// A: var = function-scoped + hoisted (initialized as undefined); let/const = block-scoped; const prohibits reassignment; let/const not re-declared in same scope.
+
+// 2) Explain hoisting.
+// A: Declarations are moved to the top of their scope at compile phase. var/function declarations hoisted; let/const hoisted but in TDZ until initialized.
+
+// 3) What is the event loop?
+// A: Scheduler that moves callbacks from microtask (Promises) & macrotask (setTimeout) queues to the call stack when it’s empty.
+
+// 4) Arrow vs regular functions?
+// A: Arrow: lexical this, no arguments/new/ prototype; concise. Regular: dynamic this, can be constructors and have prototype.
+
+// 5) Explain == vs ===.
+// A: == allows coercion following abstract equality rules; === compares type + value strictly; prefer ===.
+
+// 6) What are closures?
+// A: Functions capturing variables from their lexical environment, enabling private state & function factories.
+
+// 7) Promise.all vs Promise.any vs allSettled vs race.
+// A: all: resolve when all fulfill (fail fast). any: first fulfilled (aggregates errors). allSettled: waits for all (never throws). race: first settled (fulfilled or rejected).
+
+// 8) What is debounce vs throttle?
+// A: Debounce delays execution until inactivity; throttle enforces max rate by executing at intervals.
+
+// 9) Shallow vs deep copy for objects.
+// A: Shallow copies top-level refs (spread, Object.assign); deep copies nested refs (structuredClone, custom logic).
+
+// 10) How does prototypal inheritance work?
+// A: Objects delegate property lookups to their [[Prototype]] chain (Object.create / classes under the hood).
+```
+
+---
+
+## React
+
+```js
+// 1) What are React hooks and why introduced?
+// A: Functions (useState, useEffect, etc.) to use state/lifecycle in function components, enabling reuse via custom hooks.
+
+// 2) useEffect vs useLayoutEffect?
+// A: useEffect runs after paint (async); useLayoutEffect runs before paint (sync), useful for layout reads/writes.
+
+// 3) Keys in lists — why required?
+// A: Identify elements across renders to optimize reconciliation and avoid state mismatch.
+
+// 4) Context vs props drilling.
+// A: Context shares data globally without passing props down many levels; use sparingly for stable, global values.
+
+// 5) Controlled vs uncontrolled components.
+// A: Controlled: value from state; Uncontrolled: DOM manages value via refs.
+
+// 6) Memoization tools?
+// A: React.memo, useMemo, useCallback reduce re-renders or recomputation of stable values/functions.
+
+// 7) Suspense basics.
+// A: Declarative async UI: components can suspend while data loads; fallback UI shown meanwhile.
+
+// 8) Reconciliation algorithm idea.
+// A: Diff trees using keys and element type; updates granularity by nodes.
+
+// 9) Server Components (concept).
+// A: Rendered on server, send serialized payload to client; reduce bundle size & enable direct data access.
+
+// 10) Common performance patterns.
+// A: Split code, memoization, virtualization, stable deps, avoid inline recreations, selective context.
+```
+
+---
+
+## Node.js
+
+```js
+// 1) Single-threaded — how handle concurrency?
+// A: Event loop + async I/O; offload CPU-heavy tasks to worker threads/child processes.
+
+// 2) Common module systems.
+// A: CommonJS (require) vs ES Modules (import). Prefer ESM for modern apps.
+
+// 3) Streams—types & benefits.
+// A: Readable, Writable, Duplex, Transform; enable backpressure & memory-efficient data handling.
+
+// 4) Cluster vs worker_threads.
+// A: cluster forks multiple processes for multi-core; worker_threads run parallel JS within one process.
+
+// 5) Error handling best practice.
+// A: Central error middleware, promise rejections handling, domain-specific try/catch, fail-fast logging.
+
+// 6) EventEmitter use case.
+// A: Pub/sub pattern within process for decoupled components.
+
+// 7) N-API vs FFI.
+// A: N-API stable ABI for native addons; FFI bridges to native libs with overhead.
+
+// 8) Security basics.
+// A: Validate input, rate-limit, helmet, sanitize, limit body size, rotate secrets, pin deps.
+
+// 9) Process vs OS resource management.
+// A: process.env, process.memoryUsage, signals, graceful shutdown on SIGTERM.
+
+// 10) Package managers.
+// A: npm, yarn, pnpm; prefer lockfiles & deterministic installs.
+```
+
+---
+
+## Express
+
+```js
+// 1) Middleware pipeline.
+// A: Chain of functions (req,res,next) transforming request/response.
+
+// 2) Error middleware signature.
+// A: (err, req, res, next) — placed after routes.
+
+// 3) Router benefits.
+// A: Modular route grouping & composition.
+
+// 4) Body parsing.
+// A: express.json(), express.urlencoded(); limit size for safety.
+
+// 5) CORS setup.
+// A: cors middleware with allowed origins/methods/headers.
+
+// 6) Security headers.
+// A: helmet for sensible defaults; customize CSP.
+
+// 7) Validation strategy.
+// A: Celebrate/Joi/Zod or express-validator at boundaries.
+
+// 8) Rate limiting.
+// A: express-rate-limit or gateway-level (NGINX/Cloudflare).
+
+// 9) Logging.
+// A: morgan for access logs, pino/winston for app logs.
+
+// 10) Testing.
+// A: supertest for HTTP, jest/mocha for assertions.
+```
+
+---
+
+## Python
+
+```python
+# 1) List vs tuple vs set vs dict.
+# A: list=mutable seq; tuple=immutable seq; set=unique unordered; dict=key→value mapping.
+
+# 2) *args/**kwargs?
+# A: Collect extra positional/named args; enable flexible APIs.
+
+# 3) List/dict/set comprehensions.
+# A: Compact transforms/filters; readable + fast.
+
+# 4) Generator vs list.
+# A: Generator is lazy (saves memory), list is eager.
+
+# 5) GIL impact.
+# A: One Python bytecode-executing thread at a time; use multiprocessing for CPU-bound, threads/asyncio for IO-bound.
+
+# 6) Dataclass benefits.
+# A: Auto __init__/__repr__/eq; fewer bugs; type hints.
+
+# 7) Context manager.
+# A: with-statement ensures setup/teardown; implement via __enter__/__exit__ or @contextmanager.
+
+# 8) Virtual environments.
+# A: Isolate deps per project; reproducibility.
+
+# 9) Exceptions best practice.
+# A: EAFP, specific except blocks, avoid bare except, log context.
+
+# 10) Typing in Python.
+# A: Static hints aid tooling/linters; runtime unchanged.
+```
+
+---
+
+## MySQL
+
+```sql
+-- 1) Normalization levels.
+-- A: 1NF eliminate repeating groups; 2NF remove partial deps; 3NF remove transitive deps; BCNF stricter.
+
+-- 2) Index types.
+-- A: B-Tree (default), Hash (MEMORY), Fulltext; composite indexes for multi-column predicates.
+
+-- 3) EXPLAIN usage.
+-- A: Analyze query plans (type, key, rows, Extra) to tune indexes.
+
+-- 4) Transactions & isolation.
+-- A: ACID; isolation levels: READ UNCOMMITTED→SERIALIZABLE.
+
+-- 5) Joins.
+-- A: INNER, LEFT, RIGHT, FULL (emulated), CROSS; use ON vs WHERE accordingly.
+
+-- 6) Partitioning.
+-- A: Range, hash, list; helps very large tables maintenance & pruning.
+
+-- 7) InnoDB vs MyISAM.
+-- A: InnoDB for transactions/row-level locking; MyISAM legacy.
+
+-- 8) Deadlocks.
+-- A: Detect & rollback; prevent via consistent lock order & shorter transactions.
+
+-- 9) Replication basics.
+-- A: Primary→Replica (async/semisync), binlog-based.
+
+-- 10) Backup.
+-- A: Logical (mysqldump) vs physical (xtrabackup); test restores.
+```
+
+---
+
+## MongoDB
+
+```js
+// 1) Document model benefits.
+// A: Flexible schema, nested data, fewer joins.
+
+// 2) When to embed vs reference.
+// A: Embed for 1:1/1:few, read-optimized; reference for 1:many/many:many.
+
+// 3) Indexes.
+// A: Single, compound, multikey, text, TTL; watch selectivity & cardinality.
+
+// 4) Aggregation pipeline.
+// A: Stages like $match $group $project $lookup for analytics.
+
+// 5) Transactions.
+// A: Multi-document in replica sets/sharded clusters; use sparingly.
+
+// 6) Write concerns & read prefs.
+// A: Control durability & consistency vs latency.
+
+// 7) Sharding.
+// A: Horizontal scale via shard key; chunk balancing.
+
+// 8) Schema validation.
+// A: JSON Schema at collection level for integrity.
+
+// 9) Common pitfalls.
+// A: Large docs, unbounded arrays, missing indexes, hot shard keys.
+
+// 10) Backups.
+// A: Snapshots or mongodump; test restores + PITR with Oplog.
+```
+
+---
+
+## AWS
+
+```txt
+# 1) EC2 vs Lambda.
+# A: EC2 = servers you manage; Lambda = serverless functions billed per execution/time.
+
+# 2) S3 durability & classes.
+# A: 11 nines durability; classes: Standard, IA, Glacier variants.
+
+# 3) VPC components.
+# A: Subnets, route tables, IGW, NAT, NACLs, Security Groups.
+
+# 4) IAM best practices.
+# A: Least privilege, roles over users, MFA, access analyzer.
+
+# 5) RDS vs DynamoDB.
+# A: RDS = relational managed; DynamoDB = NoSQL key-value/Doc with auto scale.
+
+# 6) CloudFront use.
+# A: CDN for caching, TLS, geo-restrictions, signed URLs.
+
+# 7) High availability.
+# A: Multi-AZ, ALB/ELB, Auto Scaling, multi-region DR.
+
+# 8) Observability.
+# A: CloudWatch metrics/logs, X-Ray tracing, CloudTrail auditing.
+
+# 9) Networking security.
+# A: SG stateful; NACL stateless; layers of defense.
+
+# 10) Cost control.
+# A: Budgets, cost explorer, savings plans, right-sizing.
+```
+
+---
+
+## DevOps
+
+```txt
+# 1) CI vs CD.
+# A: CI: integrate & test frequently; CD: automate deployment; CDep: deploy to prod automatically.
+
+# 2) IaC benefits.
+# A: Versioned, repeatable infra (Terraform/CloudFormation).
+
+# 3) Config mgmt vs IaC.
+# A: Config tools (Ansible/Chef) manage instances; IaC provisions infra.
+
+# 4) Blue/Green vs Canary.
+# A: Blue/Green swaps environments; Canary releases to a subset gradually.
+
+# 5) Containers vs VMs.
+# A: Containers share kernel, faster & lighter; VMs virtualize hardware.
+
+# 6) Kubernetes primitives.
+# A: Pod, Deployment, Service, Ingress, ConfigMap, Secret, HPA.
+
+# 7) Observability pillars.
+# A: Logs, metrics, traces; SLO/SLI/SLA in SRE.
+
+# 8) Secrets mgmt.
+# A: Vault/KMS/Secrets Manager; avoid plain env vars in repos.
+
+# 9) Artifact repository.
+# A: Store build outputs (Docker registry, Nexus, Artifactory).
+
+# 10) Rollback patterns.
+# A: Versioned releases, immutable artifacts, automated revert.
+```
+
+---
+
+## Data Science
+
+```txt
+# 1) EDA purpose.
+# A: Understand distributions, anomalies, relationships to guide modeling.
+
+# 2) Bias-variance tradeoff.
+# A: Bias: underfit; Variance: overfit; balance via regularization & data.
+
+# 3) Feature engineering.
+# A: Transform raw data to predictive signals (encoding, scaling, interactions).
+
+# 4) Cross-validation.
+# A: Robust performance estimate; k-fold/stratified.
+
+# 5) Metrics selection.
+# A: Match metric to business & data (F1 for imbalance, MAE/MSE for regression).
+
+# 6) Leakage.
+# A: Test info in training features; causes optimistic estimates; prevent with proper splits.
+
+# 7) Imbalanced learning.
+# A: Resampling, class weights, proper metrics.
+
+# 8) Time-series split.
+# A: Respect temporal order; rolling origin.
+
+# 9) Interpretability.
+# A: SHAP/LIME, partial dependence, feature importance.
+
+# 10) Deployment basics.
+# A: Package model, expose API, monitor drift & performance.
+```
+
+---
+
+## Machine Learning
+
+```txt
+# 1) Supervised vs unsupervised.
+# A: Labeled prediction vs structure discovery.
+
+# 2) Regularization.
+# A: L1/L2 reduce overfit by penalizing weights.
+
+# 3) Ensemble types.
+# A: Bagging, boosting, stacking; improve generalization.
+
+# 4) Hyperparameter tuning.
+# A: Grid/random/Bayesian; use CV; watch leakage.
+
+# 5) SVM kernel trick.
+# A: Map to higher-dim space implicitly to separate classes.
+
+# 6) Decision trees pros/cons.
+# A: Interpretable, non-linear; prone to overfit.
+
+# 7) Gradient boosting idea.
+# A: Sequentially fit learners to residuals.
+
+# 8) ROC-AUC vs PR-AUC.
+# A: PR-AUC better for imbalanced positives.
+
+# 9) Data drift.
+# A: Shift in input/output distributions; monitor & retrain.
+
+# 10) Feature scaling.
+# A: Standardization/MinMax for distance-based models.
+```
+
+---
+
+## Cybersecurity (Blue/Red basics)
+
+```txt
+# 1) CIA triad.
+# A: Confidentiality, Integrity, Availability.
+
+# 2) Symmetric vs asymmetric crypto.
+# A: Shared key vs keypair (public/private) for encryption/signature.
+
+# 3) OWASP Top 10.
+# A: Common web risks (injection, XSS, auth, misconfig, etc.).
+
+# 4) Zero Trust.
+# A: Never trust, always verify; continuous auth & least privilege.
+
+# 5) IAM best practices.
+# A: MFA, RBAC/ABAC, short-lived creds, audit logs.
+
+# 6) Network defense layers.
+# A: Firewalls, IDS/IPS, segmentation, WAF, egress controls.
+
+# 7) Incident response steps.
+# A: Prep, Detect, Contain, Eradicate, Recover, Lessons.
+
+# 8) Vulnerability vs exploit.
+# A: Flaw vs method to abuse it; prioritize via CVSS & context.
+
+# 9) Hashing vs encryption.
+# A: One-way fingerprint vs reversible confidentiality.
+
+# 10) Logging/monitoring.
+# A: Centralize (SIEM), detect anomalies, retain securely.
+```
+
+---
+
+## Blockchain (Foundations)
+
+```txt
+# 1) Blockchain vs database.
+# A: Append-only, decentralized consensus vs centralized CRUD store.
+
+# 2) Consensus types.
+# A: PoW, PoS, PBFT; trade-offs in security, speed, cost.
+
+# 3) Smart contracts.
+# A: Deterministic programs on chain; immutable once deployed (unless upgrade pattern).
+
+# 4) Merkle tree purpose.
+# A: Efficient proof of inclusion; tamper detection.
+
+# 5) Gas in Ethereum.
+# A: Fee for execution/storage; prevents abuse, prioritizes txs.
+
+# 6) Token standards.
+# A: ERC-20 (fungible), ERC-721 (NFT), ERC-1155 (multi).
+
+# 7) Oracles.
+# A: Bring off-chain data on-chain; trust & security challenges.
+
+# 8) Layer-2s.
+# A: Rollups (optimistic/ZK) scale by moving txs off L1 with proofs.
+
+# 9) Wallet security.
+# A: Private key custody (hardware wallets), seed phrases, signing hygiene.
+
+# 10) DeFi risks.
+# A: Smart contract bugs, oracle manipulation, liquidation cascades.
+```
+
+---
+
+### Note
+
+This is a **concise high-yield starter** across stacks in code-editor format. If you want **50+ Q&A per stack**, say which stacks to expand first and I’ll generate full-length sheets as separate paste-ready files (e.g., `react_50qa.js`, `python_50qa.py`, `mysql_50qa.sql`, etc.).

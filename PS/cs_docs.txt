@@ -1,0 +1,245 @@
+🧭 1. Introduction to Cybersecurity
+What is Cybersecurity and why it matters
+Key goals: CIA Triad — Confidentiality, Integrity, Availability
+Threat landscape: cybercrime, espionage, terrorism, insider threats
+Cybersecurity vs Information Security vs Network Security
+Domains of Cybersecurity:
+    Network Security
+    Application Security
+    Endpoint Security
+    Cloud Security
+    Identity & Access Management
+    Governance, Risk & Compliance
+    Incident Response & Forensics
+
+⚙️ 2. Core Cybersecurity Principles
+CIA Triad (Confidentiality, Integrity, Availability)
+AAA Model (Authentication, Authorization, Accounting)
+Non-repudiation and accountability
+Least privilege and zero trust concepts
+Defense-in-depth and layered security
+Security through obscurity (why it’s not enough)
+Security vs usability balance
+
+💾 3. Networking Fundamentals (for Security)
+OSI & TCP/IP models (conceptual layers and protocols)
+IP addressing, DNS, DHCP
+Common protocols: HTTP/S, FTP, SSH, SMTP, SNMP
+Network devices: routers, switches, firewalls, IDS/IPS
+Ports and services (well-known vs dynamic ports)
+VPNs, VLANs, and tunneling
+Network segmentation and isolation concepts
+
+🔐 4. Cryptography Basics
+Purpose of cryptography in cybersecurity
+Symmetric vs Asymmetric encryption
+Hashing and digital signatures
+Key management and PKI (Public Key Infrastructure)
+SSL/TLS and HTTPS
+Common algorithms: AES, RSA, SHA, MD5, ECC
+Certificates, CAs, and certificate pinning
+Encryption in transit vs at rest
+
+⚡ 5. Threats, Attacks & Vulnerabilities
+Threat types:
+    Malware (virus, worm, trojan, ransomware, spyware)
+    Phishing and social engineering
+    DDoS (Distributed Denial of Service)
+    Man-in-the-Middle (MITM)
+    SQL injection, XSS, CSRF
+    Insider threats
+Attack vectors (network, application, human)
+Vulnerabilities vs exploits vs payloads
+Zero-day and supply-chain attacks
+Attack lifecycle (recon → exploit → persistence → exfiltration)
+
+🧱 6. Network Security
+Firewalls (stateful, stateless, next-gen)
+IDS/IPS (Intrusion Detection/Prevention Systems)
+Network Access Control (NAC)
+Secure network architecture (DMZ, segmentation)
+VPNs and tunneling security
+Proxy servers and reverse proxies
+Network traffic analysis and packet inspection
+Secure network design principles (zero trust networks)
+
+🧠 7. Endpoint & System Security
+Endpoint protection (antivirus, EDR, XDR)
+Patch management and OS hardening
+Device control and asset inventory
+Application whitelisting
+Secure configuration baselines (CIS Benchmarks)
+Endpoint encryption (BitLocker, FileVault)
+Remote access and BYOD policies
+Security baselines and compliance standards
+
+🧩 8. Application Security
+Secure software development lifecycle (SSDLC)
+OWASP Top 10 vulnerabilities
+Input validation and sanitization
+Authentication and session management best practices
+Secure API design and testing
+Static and Dynamic Application Security Testing (SAST, DAST)
+Secure code review
+Dependency management and supply-chain risks
+CI/CD security integration (DevSecOps concept)
+
+⚙️ 9. Cloud Security
+Shared Responsibility Model
+Cloud deployment models: Public, Private, Hybrid, Multi-cloud
+Cloud service models: IaaS, PaaS, SaaS
+Identity and Access Management (IAM) in cloud
+Cloud encryption and key management
+Cloud security tools and services:
+    AWS GuardDuty, IAM, Security Hub
+    GCP Security Command Center
+    Azure Security Center
+Cloud compliance (ISO 27017, SOC 2, CIS controls)
+Cloud misconfigurations and monitoring
+
+🧮 10. Identity & Access Management (IAM)
+Authentication vs Authorization
+MFA (Multi-Factor Authentication)
+SSO (Single Sign-On) and OAuth 2.0
+Role-Based Access Control (RBAC)
+Attribute-Based Access Control (ABAC)
+Privileged Access Management (PAM)
+Federated identity and SAML
+Zero trust access frameworks
+Least privilege implementation
+
+🔍 11. Security Operations (SecOps)
+Security Operations Center (SOC) functions
+SIEM (Security Information and Event Management)
+Log management and analysis
+Threat intelligence feeds and correlation
+Incident detection and escalation processes
+Automation (SOAR — Security Orchestration, Automation & Response)
+Endpoint telemetry and centralized monitoring
+Use cases and alert tuning
+
+🧰 12. Incident Response & Digital Forensics
+Incident Response (IR) lifecycle:
+    Preparation
+    Detection & Analysis
+    Containment
+    Eradication
+    Recovery
+    Lessons Learned
+Forensic principles: chain of custody, data preservation
+Evidence collection (disk, memory, network)
+Incident classification (severity levels)
+Root cause analysis (RCA)
+Reporting and documentation best practices
+
+💀 13. Ethical Hacking & Penetration Testing
+What is ethical hacking? (legal hacking framework)
+Stages of penetration testing:
+    Reconnaissance
+    Scanning
+    Exploitation
+    Privilege escalation
+    Reporting
+Vulnerability scanning vs penetration testing
+Red Team vs Blue Team vs Purple Team
+Common tools (conceptually):
+    Nmap, Metasploit, Burp Suite, Wireshark
+Social engineering testing and phishing simulation
+
+⚡ 14. Security Architecture & Design
+Designing secure systems from the ground up
+Principles: least privilege, fail-safe defaults, defense-in-depth
+Secure configurations for OS, databases, applications
+Network and endpoint segmentation strategies
+Encryption key management systems
+Architecture review and risk assessment
+Cloud-native security architecture
+Zero-trust network design principles
+
+🧩 15. Risk Management & Compliance
+Risk identification, analysis, and mitigation
+Vulnerability and threat assessment
+Qualitative vs quantitative risk assessment
+Compliance frameworks:
+    ISO 27001
+    NIST Cybersecurity Framework
+    GDPR
+    HIPAA
+    SOC 2
+    PCI DSS
+Audit processes and reporting
+Risk appetite and tolerance
+
+🔒 16. Governance, Policies & Frameworks
+Information Security Management System (ISMS)
+Cybersecurity governance roles and responsibilities
+Policy lifecycle: design → implement → review
+Common frameworks:
+    NIST CSF
+    COBIT
+    CIS Controls
+    ITIL Security Management
+Internal and external auditing concepts
+
+🧠 17. Advanced Security Domains
+Zero Trust Architecture (ZTA)
+Threat Hunting and Intelligence
+AI & ML in Cyber Defense (anomaly detection)
+Cyber Deception & Honeypots
+Insider threat detection and behavioral analytics
+Secure SDLC & DevSecOps integration
+Quantum-safe cryptography
+Blockchain-based identity & security
+
+☁️ 18. Cloud & Container Security
+Kubernetes and Docker security
+Container vulnerabilities and image scanning
+Runtime security and policy enforcement
+Secrets management (Vault, KMS)
+Cloud workload protection (CWPP)
+Cloud Security Posture Management (CSPM)
+Serverless security principles
+
+🔍 19. Security Analytics & AI
+Using data for security insights
+SIEM analytics and correlation
+User & Entity Behavior Analytics (UEBA)
+Threat hunting with AI models
+Security automation via ML (anomaly, phishing detection)
+Generative AI in security operations (threat summarization)
+
+🧩 20. Cyber Defense & Blue Teaming
+Intrusion detection and incident response playbooks
+Threat modeling (STRIDE, DREAD)
+MITRE ATT&CK framework for threat mapping
+SOC maturity model
+Red vs Blue vs Purple Team collaboration
+Building resilient detection pipelines
+
+💥 21. Offensive Security & Red Teaming
+Simulated attacks to test real defenses
+Adversary emulation
+Post-exploitation persistence methods
+Social engineering and phishing campaigns
+Exploitation frameworks and ethical limits
+Breach and attack simulation tools (conceptually)
+
+⚖️ 22. Cybersecurity Governance & Legal Aspects
+International cyber laws and treaties
+Privacy and data protection acts
+Digital forensics and evidence admissibility
+Cybercrime laws (CFAA, GDPR violations, etc.)
+Regulatory compliance across industries
+Cyber insurance and liability management
+
+📊 23. Security Tools Ecosystem (Conceptual Overview)
+| Category               | Common Tools                            |
+| ---------------------- | --------------------------------------- |
+| **Network Security**   | Cisco ASA, Fortinet, Palo Alto, pfSense |
+| **Endpoint Security**  | CrowdStrike, Defender ATP, SentinelOne  |
+| **Monitoring / SIEM**  | Splunk, ELK, QRadar, ArcSight           |
+| **Vulnerability Mgmt** | Nessus, Qualys, OpenVAS                 |
+| **Threat Intel**       | MISP, AlienVault, VirusTotal            |
+| **Forensics / IR**     | EnCase, Autopsy, Volatility             |
+| **Cloud Security**     | Prisma Cloud, Wiz, Orca Security        |
+| **DevSecOps**          | Snyk, Aqua, Trivy, Checkov              |

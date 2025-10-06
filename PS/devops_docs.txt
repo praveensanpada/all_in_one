@@ -1,0 +1,255 @@
+🧭 1. Fundamentals of DevOps
+What is DevOps and why it exists
+Difference between DevOps, Agile, and Traditional IT
+DevOps lifecycle: Plan → Code → Build → Test → Release → Deploy → Operate → Monitor
+Key goals: automation, collaboration, continuous improvement
+DevOps culture: breaking silos between Dev & Ops
+CALMS framework (Culture, Automation, Lean, Measurement, Sharing)
+DevOps roles and responsibilities
+
+⚙️ 2. Software Development Life Cycle (SDLC)
+Phases of SDLC (Requirements → Design → Development → Testing → Deployment → Maintenance)
+Waterfall vs Agile vs DevOps
+Continuous Integration and Continuous Deployment (CI/CD) pipeline
+Feedback loops and iterative delivery
+
+🧰 3. Core DevOps Principles
+Continuous Integration (CI)
+Continuous Delivery (CD)
+Continuous Deployment (CDep)
+Infrastructure as Code (IaC)
+Configuration Management
+Continuous Monitoring
+Continuous Feedback
+Automation and Orchestration
+Version control and change management
+
+🧱 4. Linux & System Administration Basics
+Understanding Linux architecture
+File system hierarchy
+Package management and services
+Networking fundamentals (IP, DNS, ports, SSH)
+System monitoring basics (CPU, memory, logs)
+Permissions, users, and groups
+Shell scripting concepts
+Process and daemon management
+
+🧩 5. Networking for DevOps
+OSI model and TCP/IP concepts
+IP addressing, subnetting, routing basics
+DNS, Load Balancing, and Reverse Proxy concepts
+HTTP/HTTPS and SSL/TLS
+Firewalls and security groups
+VPN, VPC, and NAT (conceptual understanding)
+
+🧾 6. Version Control Systems (Git & GitHub Concepts)
+What is Version Control
+Centralized vs Distributed VCS
+Git basics: repositories, branches, commits, merges
+Branching strategies (Git Flow, Trunk-Based)
+Pull Requests, Merge Requests
+Git hooks and tags
+GitHub, GitLab, and Bitbucket overview
+Managing code in a collaborative environment
+
+💡 7. Build Automation & Dependency Management
+What is build automation
+Build vs Compile vs Deploy
+Package managers (npm, Maven, pip, Gradle)
+Build tools (Maven, Gradle, Make, Ant)
+Artifact management and repositories (Nexus, JFrog Artifactory)
+Continuous build triggers and scheduling
+
+⚙️ 8. Continuous Integration (CI)
+Purpose of CI in modern workflows
+Automated testing in CI
+CI pipelines and triggers
+Build failures and rollback strategies
+Parallel and distributed builds
+CI metrics (build time, success rate, frequency)
+CI tools overview (Jenkins, GitHub Actions, GitLab CI, CircleCI)
+
+🚀 9. Continuous Delivery (CD)
+Difference between CI and CD
+Manual vs automated release pipelines
+Deployment environments (Dev, Staging, Prod)
+Canary releases, Blue-Green Deployments, and Rolling Updates
+Deployment approval and rollback workflows
+Artifact promotion and version tagging
+
+🧮 10. Infrastructure as Code (IaC)
+What is IaC and why it matters
+Benefits: consistency, automation, versioning
+Declarative vs Imperative IaC
+Popular IaC tools (Terraform, CloudFormation, Pulumi)
+Resource provisioning vs configuration management
+Idempotency concept
+Modular and reusable infrastructure definitions
+State management and drift detection
+
+🧩 11. Configuration Management
+Importance of configuration consistency
+Push vs Pull architecture
+Key tools: Ansible, Chef, Puppet, SaltStack
+Playbooks, cookbooks, manifests
+Templates and inventory management
+Secret management and variables
+Version-controlled configuration repositories
+
+☁️ 12. Cloud Platforms (Integration Layer)
+Cloud vs On-premises vs Hybrid
+Popular DevOps clouds: AWS, Azure, GCP
+Compute, storage, and networking overview
+IAM integration with automation tools
+Multi-cloud orchestration concepts
+Cost optimization for cloud resources
+Cloud-native architecture vs traditional hosting
+
+🧱 13. Containerization (Docker Concepts)
+What is containerization and why it’s used
+Difference between Containers vs Virtual Machines
+Docker architecture (Engine, Image, Container, Registry)
+Container lifecycle and isolation
+Docker Compose (multi-container setup concept)
+Container networking and volumes
+Image layering and caching concept
+Private container registries
+
+🧠 14. Container Orchestration (Kubernetes)
+What is Kubernetes (K8s) and why it’s needed
+Cluster architecture (Master, Worker Nodes)
+Pods, Deployments, Services, ReplicaSets, StatefulSets
+Namespaces and resource quotas
+ConfigMaps and Secrets
+Scaling concepts (Horizontal Pod Autoscaling)
+Rolling updates and rollback
+Helm Charts (packaged Kubernetes apps)
+Service Mesh concepts (Istio, Linkerd)
+
+🔁 15. Monitoring & Logging
+Importance of observability in DevOps
+Metrics, Logs, and Traces (the 3 pillars)
+Centralized logging (ELK Stack, Graylog)
+Time-series metrics (Prometheus, InfluxDB)
+Visualization tools (Grafana, Kibana)
+Alerting systems (Alertmanager, Opsgenie, PagerDuty)
+Application Performance Monitoring (Datadog, New Relic)
+Log aggregation and retention policies
+
+🔐 16. Security & Compliance (DevSecOps)
+Shift-left security concept
+Static and dynamic code analysis (SAST/DAST)
+Vulnerability scanning (containers, dependencies)
+Secrets management (Vault, AWS Secrets Manager)
+Access control policies (RBAC)
+SSL/TLS, Encryption at rest/in transit
+Compliance frameworks (SOC2, ISO 27001, PCI-DSS)
+Continuous Security Monitoring (CSM)
+
+⚡ 17. Continuous Monitoring & Feedback
+Real-time system health monitoring
+Metrics-based scaling and alerting
+Feedback loops in pipelines
+Synthetic monitoring and uptime checks
+User experience feedback integration
+
+🧾 18. Testing in DevOps
+Unit testing, Integration testing, System testing
+Automated regression tests
+Performance and load testing concepts
+Smoke testing and canary testing
+Test coverage metrics
+Test environments and data provisioning
+Continuous testing integration in pipelines
+
+📦 19. CI/CD Pipeline Orchestration
+Designing CI/CD pipelines
+Stages: Build → Test → Deploy → Monitor
+Parallel and sequential execution concepts
+Pipeline as Code (Jenkinsfile, GitHub Actions YAML)
+Artifact management across stages
+Rollback and disaster recovery workflows
+Deployment strategies (Blue-Green, Canary, Rolling)
+Security scanning and compliance checks within pipelines
+
+🧰 20. Automation & Scripting
+Shell scripting for automation
+Python and YAML in DevOps workflows
+Automating deployments and rollbacks
+Log rotation, alerts, and notifications automation
+Scheduling with cron and pipelines
+
+🌍 21. Networking & Load Balancing in Cloud
+DNS management
+Reverse proxy concepts (Nginx, HAProxy)
+Load balancing (Round Robin, Least Connections)
+Caching and CDN (CloudFront, Akamai)
+Zero downtime deployment concepts
+
+⚙️ 22. Scaling & Reliability
+Horizontal vs Vertical scaling
+Auto-scaling policies
+High availability and fault tolerance
+Failover and disaster recovery concepts
+Multi-region redundancy
+SRE principles (SLI, SLO, SLA)
+Chaos engineering basics
+
+🧠 23. Observability & SRE (Site Reliability Engineering)
+What is SRE and its role in DevOps
+SLIs (Service Level Indicators)
+SLOs (Service Level Objectives)
+SLAs (Service Level Agreements)
+Error budgets and reliability targets
+Incident response and post-mortems
+Reliability automation practices
+
+🧩 24. Collaboration & Communication
+Importance of collaboration in DevOps
+Agile ceremonies (Scrum, Kanban)
+Communication tools (Slack, Teams, Jira, Confluence)
+Documentation standards
+Change management and approval processes
+
+📊 25. DevOps Tools Ecosystem (Summary)
+| Category              | Common Tools                                 |
+| --------------------- | -------------------------------------------- |
+| **Version Control**   | Git, GitHub, GitLab, Bitbucket               |
+| **CI/CD**             | Jenkins, CircleCI, GitHub Actions, GitLab CI |
+| **IaC**               | Terraform, CloudFormation, Pulumi            |
+| **Config Management** | Ansible, Chef, Puppet                        |
+| **Containers**        | Docker, Podman                               |
+| **Orchestration**     | Kubernetes, OpenShift                        |
+| **Monitoring**        | Prometheus, Grafana, ELK Stack               |
+| **Security**          | Vault, SonarQube, Twistlock                  |
+| **Collaboration**     | Jira, Confluence, Slack                      |
+
+☁️ 26. Cloud & Multi-Environment DevOps
+Multi-environment deployments (Dev, QA, Prod)
+Multi-cloud DevOps workflows (AWS, GCP, Azure)
+Hybrid cloud automation
+Cloud-native CI/CD pipelines
+Cloud cost monitoring
+
+🧱 27. Disaster Recovery & Backup in DevOps
+RTO (Recovery Time Objective) & RPO (Recovery Point Objective)
+Backup strategies for databases, logs, and servers
+Versioned configuration recovery
+Failover testing and recovery runbooks
+
+💡 28. DevOps Metrics & KPIs
+Deployment frequency
+Lead time for changes
+Change failure rate
+Mean time to recover (MTTR)
+Infrastructure provisioning time
+Cost optimization and utilization metrics
+
+🧭 29. DevOps Maturity Levels
+| Level       | Description                                   |
+| ----------- | --------------------------------------------- |
+| **Level 1** | Manual builds, no automation                  |
+| **Level 2** | Basic CI pipelines                            |
+| **Level 3** | Full CI/CD with IaC                           |
+| **Level 4** | Monitoring, scaling, and feedback loops       |
+| **Level 5** | Fully autonomous, self-healing infrastructure |

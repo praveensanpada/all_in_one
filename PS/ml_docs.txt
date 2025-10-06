@@ -1,0 +1,253 @@
+🧭 1. Foundations of Machine Learning
+What is Machine Learning and why it matters
+Difference between AI, ML, and Deep Learning
+Traditional programming vs ML-based systems
+Core idea: “Learning from data”
+Types of learning:
+    Supervised Learning
+    Unsupervised Learning
+    Semi-supervised Learning
+    Reinforcement Learning
+Concept of generalization and overfitting
+ML lifecycle overview: Data → Model → Evaluation → Deployment
+
+📊 2. Mathematics & Statistics Fundamentals
+Linear Algebra basics (vectors, matrices, operations)
+Probability and statistics concepts (mean, variance, distribution)
+Hypothesis testing and p-values
+Correlation vs causation
+Descriptive vs inferential statistics
+Bayes’ theorem and conditional probability
+Random variables and sampling theory
+Gradient and partial derivatives (conceptual understanding)
+
+💾 3. Data Fundamentals
+What is a dataset (features, labels, and samples)
+Structured vs unstructured data
+Data collection, annotation, and labeling
+Feature types: categorical, numerical, ordinal, text, image
+Data distributions and outliers
+Data leakage and bias sources
+Training, validation, and test data splits
+
+🧰 4. Data Preprocessing & Cleaning
+Handling missing values and duplicates
+Outlier detection and removal
+Data normalization vs standardization
+Encoding categorical variables
+Feature scaling (min-max, z-score)
+Log transformation for skewed data
+Feature extraction and engineering principles
+Dimensionality reduction overview
+Data balancing (oversampling/undersampling)
+
+🧠 5. Exploratory Data Analysis (EDA)
+Understanding data distributions visually
+Summary statistics interpretation
+Correlation analysis
+Pair plots and heatmaps (conceptually)
+Detecting anomalies and trends
+Hypothesis validation through data
+Visualization frameworks overview (Matplotlib, Seaborn, Plotly)
+
+🧩 6. Supervised Learning (Prediction & Classification)
+Core concept: learning a mapping from inputs to outputs
+Regression (predicting continuous values):
+    Linear Regression
+    Polynomial Regression
+    Ridge/Lasso Regression
+Classification (predicting categories):
+    Logistic Regression
+    Decision Trees
+    Random Forests
+    Support Vector Machines (SVM)
+    k-Nearest Neighbors (k-NN)
+    Naive Bayes
+    Gradient Boosting (XGBoost, LightGBM, CatBoost)
+Evaluation metrics:
+    Regression → MSE, MAE, R²
+    Classification → Accuracy, Precision, Recall, F1, ROC-AUC
+
+🧮 7. Unsupervised Learning (Clustering & Association)
+Purpose: find structure in unlabeled data
+Clustering algorithms:
+    K-Means
+    Hierarchical Clustering
+    DBSCAN
+    Gaussian Mixture Models (GMMs)
+Dimensionality reduction:
+    Principal Component Analysis (PCA)
+    t-SNE and UMAP
+Association rule mining:
+    Apriori
+    FP-Growth
+Anomaly detection basics
+
+🧾 8. Feature Engineering
+Importance of features in model performance
+Feature selection techniques
+Removing multicollinearity
+Feature transformation and interactions
+Encoding methods (One-hot, Label, Ordinal)
+Domain-based feature crafting
+Feature importance ranking (using tree-based models)
+
+⚙️ 9. Model Training & Evaluation
+Train, validation, and test set concept
+Cross-validation (k-fold, stratified)
+Hyperparameter tuning (Grid Search, Random Search, Bayesian)
+Bias-variance tradeoff
+Regularization concepts
+Learning curves and validation curves
+Overfitting and underfitting control techniques
+
+🧠 10. Ensemble Learning
+What is ensembling and why it improves performance
+Bagging (Bootstrap Aggregation)
+Boosting (AdaBoost, Gradient Boosting, XGBoost)
+Stacking and blending models
+Voting classifiers
+When to use ensembles vs single models
+
+💡 11. Neural Networks & Deep Learning (Concepts)
+Biological inspiration and basic neuron model
+Feedforward neural networks (FNN)
+Activation functions (ReLU, Sigmoid, Tanh)
+Forward and backward propagation concepts
+Gradient descent and learning rate
+Loss functions (MSE, Cross-Entropy)
+Overfitting in neural networks and regularization
+Dropout and batch normalization (conceptually)
+Vanishing and exploding gradient problems
+
+🧩 12. Deep Learning Architectures (Overview)
+Convolutional Neural Networks (CNNs) – for images
+Recurrent Neural Networks (RNNs) – for sequences
+LSTM and GRU – for long-term dependencies
+Transformer architecture – attention-based models
+Autoencoders – for unsupervised learning
+GANs (Generative Adversarial Networks) – for data generation
+Reinforcement Learning – agent-based learning
+
+🧾 13. Evaluation Metrics
+Classification metrics: Precision, Recall, F1, ROC-AUC
+Regression metrics: MSE, RMSE, MAE
+Ranking metrics: MAP, NDCG
+Multi-class and multi-label evaluation concepts
+Confusion matrix interpretation
+Precision-recall trade-off and threshold tuning
+Cross-validation vs holdout evaluation
+
+⚡ 14. Model Optimization
+Learning rate scheduling
+Early stopping
+Batch size tuning
+Weight initialization strategies
+Transfer learning overview
+Parameter freezing and fine-tuning
+Model pruning and quantization (conceptual)
+
+🧮 15. Feature Selection & Dimensionality Reduction
+Filter methods (correlation, chi-square)
+Wrapper methods (recursive feature elimination)
+Embedded methods (Lasso, Tree-based importance)
+PCA and t-SNE conceptual understanding
+Feature redundancy elimination
+
+🧠 16. Time Series Analysis
+Sequential data characteristics
+Stationarity concept
+Moving average and exponential smoothing
+ARIMA, SARIMA, Prophet models overview
+Trend, seasonality, and residual decomposition
+Rolling windows and lag features
+Forecast evaluation metrics (MAPE, RMSE)
+
+💾 17. Natural Language Processing (NLP)
+Text preprocessing (tokenization, stemming, lemmatization)
+Bag-of-Words and TF-IDF representations
+Word embeddings (Word2Vec, GloVe)
+Sequence models for text (RNN, LSTM, Transformers)
+Sentiment analysis concept
+Named Entity Recognition (NER)
+Text classification and generation (conceptual)
+Large Language Models (LLMs) – basic idea
+
+🧩 18. Computer Vision
+Image data fundamentals
+Image preprocessing and normalization
+Feature extraction with CNNs
+Transfer learning using pretrained models (conceptually)
+Object detection and segmentation
+Image augmentation for generalization
+Applications: facial recognition, OCR, medical imaging
+
+🧰 19. Model Deployment & Productionization (MLOps)
+What is MLOps and why it’s important
+Model packaging and versioning
+REST API-based model serving
+Containerization (Docker + ML models)
+Continuous Training (CT) pipelines
+Model drift detection and retraining strategy
+Model monitoring and alerting
+Model registry and artifact tracking (MLflow, DVC concepts)
+Experiment tracking and reproducibility
+
+🧱 20. Explainable AI (XAI) & Interpretability
+Importance of model transparency
+Global vs local interpretability
+Feature importance explanation
+SHAP and LIME conceptual overview
+Counterfactual explanations
+Fairness and bias detection
+Human-in-the-loop model evaluation
+
+🔐 21. Ethics & Responsible AI
+Data privacy and anonymization concepts
+Fairness, bias, and discrimination in ML models
+Accountability and transparency
+Explainability standards (EU AI Act awareness)
+Responsible data collection practices
+
+📦 22. Tools & Ecosystem Overview
+| Category             | Common Tools                          |
+| -------------------- | ------------------------------------- |
+| **Data Handling**    | Pandas, NumPy, Polars                 |
+| **Visualization**    | Matplotlib, Seaborn, Plotly           |
+| **Modeling**         | scikit-learn, TensorFlow, PyTorch     |
+| **Tracking & MLOps** | MLflow, DVC, Weights & Biases         |
+| **Deployment**       | FastAPI, Flask, Docker, AWS SageMaker |
+| **Pipelines**        | Airflow, Prefect, Kubeflow            |
+| **Big Data**         | Spark MLlib, Hadoop Ecosystem         |
+
+🧮 23. Big Data & Distributed ML Concepts
+Data parallelism vs model parallelism
+MapReduce overview
+Batch vs streaming data processing
+Distributed ML with Spark and Dask
+Federated learning overview
+ML on large-scale datasets (sharding, batching, caching)
+
+🧠 24. Reinforcement Learning (RL)
+Agent, environment, reward, and policy concepts
+Exploration vs exploitation tradeoff
+Markov Decision Processes (MDP)
+Value-based learning (Q-Learning)
+Policy gradient methods (conceptual)
+Real-world applications (robotics, gaming, recommender systems)
+
+⚙️ 25. Recommender Systems
+Collaborative filtering (user-item matrix)
+Content-based filtering
+Hybrid recommendation systems
+Implicit vs explicit feedback
+Cold start problem
+Evaluation of recommenders (Precision@k, Recall@k)
+
+🧩 26. Model Lifecycle Management
+End-to-end model pipeline architecture
+Data ingestion and transformation
+Model training and evaluation automation
+Deployment workflow (Dev → Stage → Prod)
+Model retraining triggers
+Drift detection and retraining cadence

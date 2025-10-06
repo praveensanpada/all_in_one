@@ -1,0 +1,254 @@
+🧭 1. Cloud Computing Fundamentals
+What is Cloud Computing
+Difference between IaaS, PaaS, and SaaS
+Benefits of Cloud (Scalability, Availability, Cost Efficiency)
+Shared Responsibility Model (AWS vs User)
+Global Infrastructure Overview (Regions, Availability Zones, Edge Locations)
+On-Premise vs Cloud vs Hybrid architecture
+
+⚙️ 2. Introduction to AWS
+What is AWS and why it’s the market leader
+AWS Management Console and CLI overview
+AWS Free Tier and account setup concepts
+AWS Global Infrastructure (Region, AZ, Edge)
+Understanding IAM, EC2, S3, and RDS as the AWS Core 4
+Basic AWS pricing model (On-Demand, Reserved, Spot, Savings Plans)
+
+🔐 3. Identity and Access Management (IAM)
+Users, Groups, and Roles
+IAM Policies and Permissions
+Principle of Least Privilege
+Access Keys and Secret Keys
+Temporary Credentials and STS (Security Token Service)
+MFA (Multi-Factor Authentication)
+AWS Organizations (multi-account management)
+Service Control Policies (SCPs)
+
+🧱 4. Compute Services
+🔹 Amazon EC2 (Elastic Compute Cloud):
+EC2 instance types and families
+Launch configuration and key pairs
+Elastic IPs and Elastic Network Interfaces (ENIs)
+AMI (Amazon Machine Image)
+Auto Scaling Groups (ASG) and Load Balancers
+Spot Instances, Reserved Instances, and Savings Plans
+EC2 User Data and Metadata
+Elastic Load Balancer (ELB): Classic, ALB, NLB, Gateway
+🔹 AWS Lambda:
+Serverless computing model
+Triggers and event sources
+Cold start concept
+Lambda layers and versions
+Integration with API Gateway, S3, DynamoDB, etc.
+Step Functions (orchestration of Lambdas)
+🔹 AWS Elastic Beanstalk:
+Simplified app deployment and scaling
+Managed service model
+Environments and configurations
+
+💾 5. Storage Services
+🔹 Amazon S3 (Simple Storage Service):
+Buckets, Objects, and Regions
+Storage Classes (Standard, IA, Glacier, One Zone, Intelligent Tiering)
+Object lifecycle management and versioning
+Cross-region replication
+S3 Encryption (SSE-S3, SSE-KMS, SSE-C)
+Static website hosting
+Access control (Bucket Policy, ACLs, IAM roles)
+🔹 Amazon EBS (Elastic Block Store):
+Volume types (gp3, io1, st1, sc1)
+Snapshots and backups
+Volume attachment and resizing
+🔹 Amazon EFS (Elastic File System):
+Shared file storage for multiple EC2 instances
+Performance modes (General Purpose, Max I/O)
+Lifecycle management
+🔹 Amazon Glacier:
+Archival storage and retrieval tiers
+Vaults and retrieval policies
+
+🧩 6. Database Services
+🔹 Amazon RDS (Relational Database Service):
+Supported engines (MySQL, PostgreSQL, Oracle, MariaDB, SQL Server)
+Multi-AZ deployment for high availability
+Read replicas for scaling
+Automated backups and snapshots
+Performance tuning and parameter groups
+🔹 Amazon Aurora:
+Aurora MySQL and Aurora PostgreSQL
+Serverless and Global Database concepts
+Replication and scaling
+🔹 Amazon DynamoDB:
+NoSQL database concepts
+Partition keys and sort keys
+Indexes (Global and Local Secondary Indexes)
+Read/Write capacity units
+DAX (DynamoDB Accelerator)
+🔹 Amazon ElastiCache:
+Redis and Memcached support
+Caching strategy and TTL management
+Cluster configuration
+
+🌐 7. Networking & Content Delivery
+🔹 Amazon VPC (Virtual Private Cloud):
+CIDR, Subnets, and IP addressing
+Route tables, Internet Gateway, and NAT Gateway
+Security Groups and Network ACLs
+VPC Peering and Transit Gateway
+PrivateLink and Endpoints
+Elastic Network Interface (ENI)
+VPC Flow Logs
+🔹 Route 53 (DNS Service):
+Hosted zones and record sets
+Routing policies (Simple, Weighted, Latency-based, Geolocation, Failover)
+Domain registration and DNS failover
+🔹 CloudFront (CDN):
+Edge locations and caching
+Origins and distributions
+Signed URLs and cookies
+Integration with S3 and ALB
+🔹 AWS Direct Connect & VPN:
+Private connectivity between on-premise and AWS
+Site-to-Site VPN
+Hybrid cloud architecture concepts
+
+🔒 8. Security, Identity & Compliance
+AWS IAM & Organizations
+Key Management Service (KMS)
+AWS Secrets Manager
+AWS Shield and WAF (Web Application Firewall)
+GuardDuty (threat detection)
+Inspector (vulnerability scanning)
+Macie (data classification and protection)
+CloudHSM (dedicated hardware security modules)
+Compliance and audit tools (Artifact, Security Hub)
+
+⚙️ 9. Developer Tools
+AWS CLI and SDKs
+AWS Cloud9 (browser IDE)
+CodeCommit (Git repositories)
+CodeBuild (build automation)
+CodeDeploy (deployment automation)
+CodePipeline (CI/CD orchestration)
+AWS X-Ray (application tracing and debugging)
+
+🧠 10. Management & Monitoring
+CloudWatch (metrics, alarms, logs, dashboards)
+CloudTrail (API activity tracking and auditing)
+AWS Config (resource inventory and compliance)
+AWS Trusted Advisor (best practices recommendations)
+AWS Budgets and Cost Explorer
+Resource tagging strategy
+AWS Health Dashboard
+
+🧮 11. Container Services
+Amazon ECS (Elastic Container Service)
+Fargate (serverless container execution)
+Amazon EKS (Elastic Kubernetes Service)
+Docker image management with Amazon ECR
+Service discovery, task definitions, and load balancing
+Auto-scaling containerized workloads
+
+🧰 12. Application Integration
+Amazon SQS (Simple Queue Service) — message queuing
+Amazon SNS (Simple Notification Service) — pub/sub model
+Amazon EventBridge — event-driven architecture
+AWS Step Functions — workflow orchestration
+Amazon MQ — managed message broker
+AWS AppSync — GraphQL APIs
+
+🧾 13. Analytics & Big Data
+Amazon Kinesis (streaming data processing)
+Kinesis Data Firehose, Data Streams, and Analytics
+Amazon EMR (Hadoop/Spark cluster)
+Amazon Athena (serverless SQL queries on S3)
+AWS Glue (ETL automation)
+Amazon QuickSight (data visualization)
+AWS Lake Formation (data lake setup and governance)
+
+🧠 14. AI & Machine Learning Services
+Amazon SageMaker (model training, deployment, tuning)
+AWS Rekognition (image & video analysis)
+Amazon Comprehend (NLP & text sentiment)
+Amazon Polly (text-to-speech)
+Amazon Transcribe and Translate
+Amazon Lex (chatbots and voice assistants)
+Amazon Bedrock (foundation models & GenAI)
+
+📦 15. Migration & Transfer Services
+AWS Database Migration Service (DMS)
+AWS Snowball / Snowmobile (physical data transfer)
+AWS DataSync (automated data movement)
+Application Migration Service (AWS MGN)
+Server Migration Service (SMS)
+Schema Conversion Tool (SCT)
+
+⚡ 16. DevOps & Automation
+Infrastructure as Code (IaC) concept
+AWS CloudFormation templates
+AWS CDK (Cloud Development Kit)
+Terraform on AWS (IaC alternative)
+Blue-Green deployment strategies
+Canary and rolling updates
+CI/CD pipelines with CodePipeline and GitHub Actions
+Serverless deployment automation
+
+🧩 17. Hybrid & Edge Computing
+AWS Outposts (on-premises AWS)
+AWS Local Zones
+Wavelength (edge computing for 5G)
+Snow Family (edge and offline computing)
+AWS IoT Core (IoT device connectivity and management)
+
+💰 18. Billing & Cost Optimization
+AWS Pricing models
+Free Tier usage understanding
+Billing alerts and budgets
+Consolidated billing and Organizations
+Cost allocation tags
+Reserved instance purchasing strategy
+Spot instance optimization
+Savings Plans management
+
+🧱 19. High Availability & Fault Tolerance
+Multi-AZ and Multi-Region deployment
+Load balancing across zones
+Health checks and failover mechanisms
+Disaster recovery (DR) strategies (Backup & Restore, Pilot Light, Warm Standby, Multi-Site Active/Active)
+Elastic scaling policies
+S3 cross-region replication
+
+🧭 20. Architecture Design & Best Practices
+AWS Well-Architected Framework (5 pillars):
+Operational Excellence
+Security
+Reliability
+Performance Efficiency
+Cost Optimization
+Designing scalable & decoupled systems
+Microservices vs Monolithic architecture on AWS
+Event-driven architecture (SQS, SNS, Lambda)
+Data Lake and Data Mesh patterns
+Multi-region, multi-account setup best practices
+
+☁️ 21. Serverless Architecture
+Serverless ecosystem (Lambda, API Gateway, DynamoDB, S3)
+Event-driven integrations
+Serverless CI/CD pipelines
+Step Functions orchestration
+Monitoring and debugging serverless workloads
+
+🧩 22. Cloud Security & Compliance
+Encryption at rest and in transit
+KMS and Secrets Manager for key handling
+CloudTrail and CloudWatch integration for auditing
+Identity Federation (SSO, Cognito)
+Compliance frameworks (SOC, ISO, PCI, GDPR)
+Logging and access auditing strategy
+
+⚙️ 23. Disaster Recovery & Backup
+DR patterns (Pilot Light, Warm Standby, Multi-Site Active)
+RPO and RTO objectives
+Backup lifecycle in S3 Glacier and EBS snapshots
+Multi-region failover configuration
+Testing DR plans

@@ -1,0 +1,262 @@
+🧭 1. Database Fundamentals
+What is a Database and DBMS
+Difference between SQL (Relational) and NoSQL (Non-relational)
+When to use MongoDB vs MySQL
+Key MongoDB characteristics (Document-based, Schema-less, Scalable)
+CAP Theorem (Consistency, Availability, Partition Tolerance)
+BSON format (Binary JSON)
+MongoDB Ecosystem (Atlas, Compass, Shell, Drivers)
+
+⚙️ 2. MongoDB Architecture Overview
+Client → Server → Database flow
+MongoDB server components (mongod, mongos)
+Storage engine (WiredTiger)
+Journaling and Write-Ahead Logs
+Query Execution Engine
+Read/Write paths
+Memory-mapped files and data caching
+Replica set and sharded cluster structure
+
+🧱 3. Core Concepts
+Database → Collection → Document hierarchy
+Understanding Collections (similar to tables)
+Documents and Fields (similar to rows and columns)
+BSON data types (String, Number, Boolean, Array, Object, Date, ObjectId)
+Flexible schema design principles
+Embedded vs Referenced documents
+Primary _id field and ObjectId concept
+
+🧩 4. CRUD Fundamentals
+Create, Read, Update, Delete operations (conceptually)
+Insert operations (single/multiple)
+Query filters (field-based, comparison operators)
+Update operations (set, push, pull, inc)
+Deleting documents safely
+Upsert concept (update or insert)
+Atomic operations in MongoDB
+
+🧠 5. Data Modeling
+Understanding schema design in NoSQL
+Denormalization vs normalization
+Embedding vs referencing trade-offs
+One-to-One, One-to-Many, Many-to-Many relations
+Subdocuments and arrays
+Avoiding deep nesting
+Common schema design patterns:
+    Bucket pattern
+    Outlier pattern
+    Extended reference pattern
+    Computed pattern
+
+🌐 6. Querying Concepts
+Filtering with query operators
+Comparison operators (gt, lt, ne, in, nin)
+Logical operators (and, or, not, nor)
+Element operators (exists, type)
+Evaluation operators (regex, text, expr)
+Array query operators (all, elemMatch, size)
+Projection (returning specific fields only)
+Sorting and limiting query results
+Pagination with skip and limit
+
+🧮 7. Indexing
+What is an Index and why it’s needed
+Types of indexes in MongoDB:
+    Single-field index
+    Compound index
+    Multikey index (arrays)
+    Text index
+    Hashed index
+    Geospatial index
+Index direction (ascending/descending)
+Index selectivity and cardinality
+Index impact on performance
+Covered queries and index intersection
+Analyzing queries with explain() (conceptually)
+
+🧠 8. Aggregation Framework
+What is aggregation and when to use it
+Difference between simple queries and aggregation
+Pipeline stages overview:
+    Match
+    Project
+    Group
+    Sort
+    Limit / Skip
+    Lookup (joins)
+    Unwind (flatten arrays)
+    Merge / Out (write results)
+Expressions and Accumulators (sum, avg, count, min, max)
+Nested pipelines and sub-aggregations
+Performance implications of aggregation
+Real-world use cases (reports, analytics, summarization)
+
+🧰 9. Relationships and References
+Embedded documents vs referenced collections
+One-to-One and One-to-Many relationships
+Many-to-Many using arrays of references
+Manual references vs DBRefs
+Trade-offs between embedding and referencing
+Lookup in aggregation (join equivalent)
+Denormalized relationship handling
+
+🧾 10. Transactions
+What are transactions and when needed in MongoDB
+Multi-document transactions
+ACID properties in MongoDB
+Read and write concerns
+Write acknowledgments and journaling
+Transaction isolation levels
+Retryable writes concept
+Use cases for transactions (banking, inventory, etc.)
+
+⚙️ 11. Schema Validation
+Dynamic vs strict schema
+Validation rules in MongoDB collections
+Data type enforcement
+Required fields concept
+Range and format validation
+Validation actions (warn, error)
+Versioned schema management
+
+🧩 12. Indexing & Query Optimization
+Covered queries and index scans
+Avoiding collection scans
+Compound index optimization
+Index intersection and order importance
+Query planner and execution stages
+Explain plan analysis
+Caching behavior
+Query optimization strategies
+Avoiding large $in queries and heavy $or filters
+
+🧠 13. Aggregation (Advanced Concepts)
+Pipeline optimization stages
+Faceted aggregation (multi-pipeline processing)
+Bucket and bucketAuto stages
+Lookup with pipeline (advanced joins)
+Merge vs Out differences
+Text search with scoring
+Grouping large datasets efficiently
+Combining map-reduce style logic with aggregation
+
+🔐 14. Security Concepts
+User authentication and roles
+Database-level access control
+Role-based access (readWrite, dbAdmin, clusterAdmin)
+TLS/SSL encryption for MongoDB connections
+IP whitelisting and network security
+Field-level encryption (FLE)
+Authentication mechanisms (SCRAM, x.509, LDAP, Kerberos)
+Avoiding injection and unsafe queries
+
+💾 15. Backup and Restore
+Logical backups using dumps
+Physical backups and snapshots
+Incremental backups
+Cluster backup strategies
+MongoDB Atlas backup services
+Point-in-time recovery (PITR)
+Backup consistency for sharded and replica sets
+
+⚡ 16. Replication
+What is replication and why it matters
+Replica set architecture (Primary, Secondary, Arbiter)
+Read and write operations in replica sets
+Failover and election process
+Read preference modes (primary, secondary, nearest)
+Write concerns in replication
+Data consistency during replication lag
+Oplog and recovery
+
+🧭 17. Sharding (Horizontal Scaling)
+What is sharding and when to use it
+Shard key and shard key selection strategy
+Range-based vs hashed sharding
+Balancer and chunk management
+Config servers and mongos router
+Data distribution and scaling out
+Resharding and moving chunks
+Sharding performance optimization
+
+🧩 18. Performance Tuning
+Index tuning and analysis
+Memory and cache management
+Disk I/O optimization
+Query concurrency and connection pools
+Document size and array limits
+Aggregation pipeline optimization
+Profiling slow queries
+Splitting large collections into smaller partitions
+Balancing read/write workloads
+
+📊 19. Monitoring and Maintenance
+Server monitoring metrics (CPU, memory, disk I/O)
+MongoDB logs (operation logs, replication logs, error logs)
+Profiling tools and performance insights
+MongoDB Atlas monitoring dashboards
+Replica lag and failover monitoring
+Alerts and automated health checks
+Database compacting and cleanup
+
+☁️ 20. Cloud and Deployment
+On-premise vs cloud-managed MongoDB (Atlas)
+Cluster creation and scaling
+Connection strings and SRV records
+Multi-region clusters and geo-distribution
+Backup and snapshot automation
+Integrating MongoDB with Kubernetes and Docker
+Serverless MongoDB concepts
+
+🧮 21. Data Management
+Importing and exporting data (CSV, JSON, BSON)
+Bulk operations (bulkWrite, batch inserts)
+Archiving old or cold data
+Partitioning large datasets logically
+Time-series collections
+Soft delete pattern (isDeleted flag)
+Data lifecycle policies in Atlas
+
+🧠 22. Advanced Features
+Change Streams for real-time data updates
+Triggers in MongoDB Atlas
+Time-series data management
+Field-level encryption
+Read/write concern tuning
+Causal consistency and snapshot reads
+GridFS (file storage in MongoDB)
+
+🧩 23. Integration and Ecosystem
+MongoDB Drivers (Node.js, Python, Java, Go)
+Using MongoDB with ORMs (Mongoose, Prisma, TypeORM)
+REST API and GraphQL integration
+Using MongoDB in RAG pipelines and AI systems
+Aggregation in analytics dashboards
+MongoDB Atlas Search (full-text search)
+MongoDB with Kafka or RabbitMQ
+
+🧱 24. Real-World Design Patterns
+Polymorphic pattern (for varying document types)
+Bucket pattern (time-based storage)
+Extended reference pattern
+Computed pattern (pre-calculated fields)
+Subset pattern (storing partial data for performance)
+Tree and hierarchy modeling
+Audit trail pattern
+
+🧠 25. Administration and DevOps
+User management and access control
+Replica set maintenance
+Cluster scaling and balancing
+Rolling updates and schema migrations
+Backup scheduling
+Disk usage and compaction
+Health and performance alerts
+
+🧩 26. Data Analytics and BI Integration
+MongoDB BI Connector concepts
+Using aggregation for analytics
+MongoDB Compass for visualization
+Data pipelines for ETL
+Integration with Power BI / Tableau
+Exporting data to warehouses (BigQuery, Snowflake)

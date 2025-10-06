@@ -1,0 +1,369 @@
+# ============================================================
+# 🧭 0) RUNTIME & SETUP (quick notes)
+# - Python is dynamically typed, garbage-collected, interpreted.
+# - Use virtual environments to isolate dependencies:
+#   python -m venv .venv  |  source .venv/bin/activate (Unix)  |  .venv\Scripts\activate (Win)
+# ============================================================
+
+
+# ============================================================
+# 1) BASICS: VARIABLES, TYPES, OPERATORS
+# ============================================================
+
+x = 42                # int
+y = 3.14              # float
+name = "Buddy"        # str (immutable)
+is_ok = True          # bool
+nothing = None        # NoneType
+
+# Type checking / conversion
+type_x = type(x)                   # <class 'int'>
+as_int = int(3.9)                  # 3
+as_float = float("2.5")            # 2.5
+as_str = str(123)                  # "123"
+as_bool = bool("")                 # False (empty -> Falsey)
+
+# Arithmetic: + - * / // % **
+a, b = 7, 3
+sum_ = a + b                       # 10
+div = a / b                        # 2.333...
+floordiv = a // b                  # 2
+mod = a % b                        # 1
+pow_ = a ** b                      # 343
+
+# Comparison: == != < <= > >= ; Logic: and or not ; Identity: is / is not ; Membership: in / not in
+logic = (a > b) and (name != "")
+
+# Multiple assignment & unpacking
+i, j, k = 1, 2, 3
+i, j = j, i                         # swap
+
+
+# ============================================================
+# 2) STRINGS (UNICODE), F-STRINGS, COMMON METHODS
+# ============================================================
+
+s = "  Hello, Python!  "
+clean = s.strip()                   # "Hello, Python!"
+upper = clean.upper()               # "HELLO, PYTHON!"
+starts = clean.startswith("He")     # True
+parts = clean.split(",")            # ["Hello", " Python!"]
+joined = "-".join(["a", "b", "c"])  # "a-b-c"
+find_ix = clean.find("Python")      # index or -1
+
+# Slicing (works on sequences: str, list, tuple)
+sub = clean[0:5]                    # "Hello"
+every_other = clean[::2]
+reversed_str = clean[::-1]
+
+# f-strings
+who = "Buddy"; n = 2
+msg = f"Hi {who}, you have {n} new messages."
+
+
+# ============================================================
+# 3) COLLECTIONS: LIST, TUPLE, SET, DICT
+# ============================================================
+
+# LIST (mutable, ordered)
+nums = [1, 2, 3]
+nums.append(4)                      # [1,2,3,4]
+nums.extend([5, 6])                 # [1..6]
+popped = nums.pop()                 # 6 (removed)
+nums.insert(0, 0)                   # [0,1,2,3,4,5]
+nums.remove(3)                      # removes first 3
+exists = 2 in nums                  # True
+sorted_copy = sorted(nums)          # new list
+nums.sort(reverse=True)             # in-place sort
+
+# TUPLE (immutable, ordered)
+point = (10, 20)
+x_coord, y_coord = point
+
+# SET (unique, unordered)
+unique = {1, 2, 2, 3}               # {1,2,3}
+unique.add(4)
+unique.discard(2)
+isect = unique & {3,4,5}            # intersection
+union = unique | {5,6}              # union
+diff = unique - {1}                 # difference
+
+# DICT (mapping, mutable)
+user = {"name": "Buddy", "role": "Dev"}
+user["city"] = "Indore"
+has_key = "name" in user            # True
+keys = list(user.keys())            # ["name","role","city"]
+vals = list(user.values())
+items = list(user.items())
+user.setdefault("age", 25)          # set if missing
+user.update({"role": "Engineer"})   # merge/update
+removed = user.pop("city", None)    # remove with default
+
+# frozenset → immutable + unordered + unique elements
+
+# 🔹 Basic idea
+# A frozenset is just like a normal set, but it cannot be changed after creation.
+# You can iterate or perform set operations, but cannot add/remove items.
+
+# Creation
+fs = frozenset([1, 2, 3, 2])   # duplicates removed → frozenset({1, 2, 3})
+
+# Properties
+# - Immutable → cannot modify after creation
+# - Unordered → no index or slicing
+# - Unique → duplicates auto-removed
+
+# Common uses
+# ✅ As a dictionary key (since it’s hashable)
+# ✅ To represent fixed sets of values
+
+# Example operations
+fs2 = frozenset([3, 4, 5])
+print(fs.union(fs2))       # frozenset({1, 2, 3, 4, 5})
+print(fs.intersection(fs2))# frozenset({3})
+print(fs.difference(fs2))  # frozenset({1, 2})
+
+# ❌ Invalid (will raise AttributeError)
+# fs.add(6)
+# fs.remove(2)
+
+# ✅ Valid operations: len(), in, union(), intersection(), difference(), issubset(), issuperset()
+
+# ============================================================
+# 4) COMPREHENSIONS (EXPRESSIVE TRANSFORMS)
+# ============================================================
+
+# List comprehension
+squares = [n*n for n in range(6)]                 # [0,1,4,9,16,25]
+evens = [n for n in range(10) if n % 2 == 0]
+
+# Dict comprehension
+name_lengths = {k: len(k) for k in ["apple","pear"]}
+
+# Set comprehension
+uniq_squares = {n*n for n in [1,2,2,3]}
+
+# Generator expression (lazy)
+gen = (n*n for n in range(1_000_000))             # use next(gen) to consume
+
+
+# ============================================================
+# 5) CONTROL FLOW: IF / MATCH / LOOPS / ENUMERATE / ZIP
+# ============================================================
+
+val = 2
+if val == 1:
+    result = "one"
+elif val in (2, 3):
+    result = "two or three"
+else:
+    result = "other"
+
+# Structural pattern matching (Python 3.10+)
+match val:
+    case 1:
+        tag = "one"
+    case 2 | 3:
+        tag = "two_or_three"
+    case _:
+        tag = "other"
+
+# Loops
+for i in range(3):
+    pass
+
+# enumerate & zip
+letters = ["a", "b", "c"]
+for idx, ch in enumerate(letters):  # (0,"a"), (1,"b"), ...
+    pass
+
+nums2 = [10, 20, 30]
+for ch, num in zip(letters, nums2): # ("a",10)...
+    pass
+
+# while with break/continue
+count = 0
+while True:
+    count += 1
+    if count == 3:
+        break
+
+
+# ============================================================
+# 6) FUNCTIONS, *ARGS / **KWARGS, SCOPE, LAMBDAS
+# ============================================================
+
+def greet(name: str = "World") -> str:
+    """Returns a friendly greeting."""
+    return f"Hello, {name}!"
+
+def accumulator(tax: float, *amounts: float, **meta):
+    """Star-args collect extra positionals; kwargs collect named."""
+    subtotal = sum(amounts)
+    return {
+        "total": subtotal * (1 + tax),
+        "meta": meta,
+    }
+
+# Closures: functions carrying enclosed state
+def make_counter():
+    count = 0
+    def inc():
+        nonlocal count
+        count += 1
+        return count
+    return inc
+
+inc = make_counter()  # inc() -> 1, 2, 3 ...
+
+# Lambda (small anonymous function)
+double = lambda x: x * 2
+
+
+# ============================================================
+# 7) EXCEPTIONS: TRY / EXCEPT / ELSE / FINALLY / RAISE
+# ============================================================
+
+def safe_div(a, b):
+    try:
+        return a / b
+    except ZeroDivisionError as e:
+        return float("inf")
+    except (TypeError, ValueError):
+        return None
+    else:
+        # runs only if no exception
+        pass
+    finally:
+        # always runs (cleanup/logging)
+        pass
+
+
+# ============================================================
+# 8) FILES & PATHS (STANDARD LIB)
+# ============================================================
+
+from pathlib import Path
+import json
+
+# Paths
+p = Path("data/example.json")
+p.parent.mkdir(parents=True, exist_ok=True)
+
+# Write text / read text
+p.write_text('{"ok": true}\n', encoding="utf-8")
+content = p.read_text(encoding="utf-8")
+
+# JSON handling
+obj = json.loads(content)
+p2 = Path("data/out.json")
+p2.write_text(json.dumps(obj, indent=2), encoding="utf-8")
+
+# Context manager (ensures close)
+with open("data/sample.txt", "w", encoding="utf-8") as f:
+    f.write("Hello\n")
+
+
+# ============================================================
+# 9) DATETIME & TIMEZONES
+# ============================================================
+
+from datetime import datetime, timedelta, timezone
+
+now_utc = datetime.now(timezone.utc)
+in_2_days = now_utc + timedelta(days=2)
+iso = now_utc.isoformat()           # ISO 8601 string
+
+
+# ============================================================
+# 10) OOP: CLASSES, DATACLASSES, PROPERTIES, DUNDER METHODS
+# ============================================================
+
+class Person:
+    """Simple class with encapsulation and readable repr."""
+    def __init__(self, name: str):
+        self._name = name
+
+    @property
+    def name(self):
+        return self._name
+
+    def speak(self) -> str:
+        return f"Hi, I’m {self._name}"
+
+    def __repr__(self):
+        return f"Person(name={self._name!r})"
+
+class Employee(Person):
+    def __init__(self, name: str, role: str):
+        super().__init__(name)
+        self.role = role
+
+    def work(self) -> str:
+        return f"{self.name} works as {self.role}"
+
+# Data classes: auto __init__/__repr__/comparisons
+from dataclasses import dataclass
+
+@dataclass(frozen=False, slots=True)
+class Point:
+    x: float
+    y: float
+
+
+# ============================================================
+# 11) ITERATORS, GENERATORS, YIELD, CONTEXT MANAGERS
+# ============================================================
+
+class CountDown:
+    """Custom iterator."""
+    def __init__(self, start: int):
+        self.current = start
+    def __iter__(self):
+        return self
+    def __next__(self):
+        if self.current <= 0:
+            raise StopIteration
+        self.current -= 1
+        return self.current + 1
+
+def gen_range(n):
+    """Generator example."""
+    for i in range(n):
+        yield i
+
+# Context manager via generator
+from contextlib import contextmanager
+
+@contextmanager
+def open_w(path: str):
+    f = open(path, "w", encoding="utf-8")
+    try:
+        yield f
+    finally:
+        f.close()
+
+# with open_w("data/cm.txt") as f: f.write("ok")
+
+
+# ============================================================
+# 12) FUNCTIONAL TOOLS: ITERTOOLS / FUNCTOOLS / OPERATOR
+# ============================================================
+
+from itertools import islice, chain, groupby
+from functools import lru_cache, partial
+from operator import itemgetter
+
+# itertools
+g = (n*n for n in range(10))
+first_three = list(islice(g, 3))       # [0,1,4]
+chained = list(chain([1,2], [3,4]))    # [1,2,3,4]
+
+# functools
+@lru_cache(maxsize=256)
+def fib(n: int) -> int:
+    return n if n < 2 else fib(n-1) + fib(n-2)
+
+times2 = partial(lambda a, b: a*b, 2)   # times2(x) == 2*x
+
+# operator

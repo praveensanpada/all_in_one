@@ -1,0 +1,651 @@
+// =======================================
+// 🧭 1. BASICS & VARIABLES
+// =======================================
+
+// JavaScript is dynamically typed
+let x = 10;              // number
+let y = "Hello";         // string
+let z = true;            // boolean
+let a = null;            // null
+let b;                   // undefined
+
+// typeof checks variable type
+console.log(typeof x);   // "number"
+
+// const = cannot reassign, let = block scoped, var = function scoped
+const PI = 3.1416;
+let count = 0;
+var globalVar = "Visible everywhere";
+
+// Hoisting: var and function declarations move to top of scope
+
+// =======================================
+// ⚙️ 2. OPERATORS & LOGIC
+// =======================================
+
+// Arithmetic: + - * / % **
+console.log(5 ** 2); // Exponentiation = 25
+
+// Comparison: == vs ===
+console.log("5" == 5);  // true  (type conversion)
+console.log("5" === 5); // false (strict compare)
+
+// Logical: && || !
+let condition = (x > 5 && y === "Hello");
+
+// Nullish Coalescing
+let result = null ?? "Fallback"; // → "Fallback"
+
+// Ternary
+let access = (age >= 18) ? "Allowed" : "Denied";
+
+// =======================================
+// 🔁 3. CONTROL FLOW
+// =======================================
+
+if (x > 10) {
+  console.log("Greater");
+} else if (x === 10) {
+  console.log("Equal");
+} else {
+  console.log("Smaller");
+}
+
+// Loops
+for (let i = 0; i < 3; i++) console.log(i);
+while (count < 3) count++;
+
+// break / continue control loops
+
+// =======================================
+// 🔧 4. FUNCTIONS
+// =======================================
+
+// Function declaration
+function greet(name) {
+  return `Hello ${name}`;
+}
+
+// Function expression
+const square = function(n) {
+  return n * n;
+};
+
+// Arrow function
+const add = (a, b) => a + b;
+
+// Default params & rest
+const total = (tax = 0.1, ...items) => items.reduce((s, v) => s + v, 0) * (1 + tax);
+
+// Call / Apply / Bind
+function intro(greeting) {
+  console.log(`${greeting}, I am ${this.name}`);
+}
+intro.call({ name: "Buddy" }, "Hey");
+
+// =======================================
+// 🔠 5. STRINGS
+// =======================================
+
+let text = "JavaScript";
+console.log(text.length);             // 10
+console.log(text.toUpperCase());      // "JAVASCRIPT"
+console.log(text.slice(0, 4));        // "Java"
+console.log(text.includes("Script")); // true
+console.log(text.replace("Java", "Type")); // "TypeScript"
+console.log(`Template literal: ${text}`); // Interpolation
+
+// =======================================
+// 🔢 6. NUMBERS & MATH
+// =======================================
+
+let n = 10.567;
+console.log(Math.round(n));   // 11
+console.log(Math.floor(n));   // 10
+console.log(Math.ceil(n));    // 11
+console.log(Math.random());   // Random 0–1
+console.log(Number.isInteger(10.5)); // false
+
+// =======================================
+// 📚 7. ARRAYS
+// =======================================
+
+let arr = [1, 2, 3, 4, 5];
+
+// Common Methods
+arr.push(6);       // Add to end
+arr.pop();         // Remove last
+arr.shift();       // Remove first
+arr.unshift(0);    // Add at start
+console.log(arr.includes(3)); // true
+
+// Transformations
+let doubled = arr.map(num => num * 2);
+let evens = arr.filter(num => num % 2 === 0);
+let totalSum = arr.reduce((acc, val) => acc + val, 0);
+
+// Find / Sort / Slice
+console.log(arr.find(x => x > 3)); // 4
+arr.sort((a,b) => b - a);          // Descending
+let sliced = arr.slice(1, 3);      // Portion
+
+// =======================================
+// 🧱 8. OBJECTS
+// =======================================
+
+let user = {
+  name: "Buddy",
+  age: 25,
+  greet() {
+    console.log(`Hi ${this.name}`);
+  }
+};
+
+user.city = "Indore";  // Add new prop
+delete user.age;       // Delete prop
+console.log(Object.keys(user));   // ["name", "greet", "city"]
+console.log(Object.values(user)); // ["Buddy", ƒ, "Indore"]
+
+// Destructuring
+const { name, city } = user;
+
+// =======================================
+// 🧩 9. SETS & MAPS
+// =======================================
+
+// Set (Unique Values)
+let s = new Set([1, 2, 2, 3]);
+s.add(4); s.delete(1);
+console.log(s.has(3)); // true
+console.log(s.size);   // 3
+
+// Map (Key-Value)
+let m = new Map();
+m.set("name", "Buddy");
+m.set("role", "Developer");
+console.log(m.get("name")); // Buddy
+console.log(m.has("role")); // true
+
+// =======================================
+// ⏱️ 10. DATE
+// =======================================
+
+let d = new Date();
+console.log(d.toISOString());
+console.log(d.getFullYear(), d.getMonth() + 1, d.getDate());
+
+// =======================================
+// 🌐 11. JSON
+// =======================================
+
+let jsonStr = JSON.stringify(user);
+let jsonObj = JSON.parse(jsonStr);
+console.log(jsonObj.name); // Buddy
+
+// =======================================
+// 🧠 12. ASYNC JS (PROMISES / ASYNC-AWAIT)
+// =======================================
+
+function fetchData() {
+  return new Promise(resolve => {
+    setTimeout(() => resolve("Data Loaded"), 1000);
+  });
+}
+
+fetchData().then(res => console.log(res));
+
+// Async/Await version
+async function loadData() {
+  const data = await fetchData();
+  console.log("Async:", data);
+}
+loadData();
+
+// =======================================
+// 🔄 13. ERROR HANDLING
+// =======================================
+
+try {
+  throw new Error("Custom Error");
+} catch (err) {
+  console.error(err.message);
+} finally {
+  console.log("Always runs");
+}
+
+// =======================================
+// 🧠 14. CLASSES & OOP
+// =======================================
+
+class Person {
+  constructor(name) {
+    this.name = name;
+  }
+  speak() {
+    console.log(`Hi, I’m ${this.name}`);
+  }
+}
+
+class Employee extends Person {
+  constructor(name, role) {
+    super(name);
+    this.role = role;
+  }
+  work() {
+    console.log(`${this.name} works as ${this.role}`);
+  }
+}
+
+const e1 = new Employee("Buddy", "Engineer");
+e1.work();
+
+// =======================================
+// 🧩 15. MODULES (Conceptually)
+// =======================================
+
+// export const PI = 3.14;
+// export function add(a,b){return a+b;}
+// import {PI, add} from './math.js'
+
+// =======================================
+// ⚡ 16. ADVANCED (CLOSURES / PROTOTYPES)
+// =======================================
+
+// Closure → Inner function remembers outer scope
+function counter() {
+  let count = 0;
+  return () => ++count;
+}
+const inc = counter();
+inc(); inc(); // count persists internally
+
+// Prototype chain (Inheritance backbone)
+function Animal(name) { this.name = name; }
+Animal.prototype.speak = function() { console.log(this.name + " speaks"); };
+let dog = new Animal("Doggo");
+dog.speak();
+
+// =======================================
+// 💥 17. ES6+ MODERN FEATURES
+// =======================================
+
+// Destructuring
+const arr2 = [10, 20];
+const [a1, a2] = arr2;
+
+// Spread & Rest
+const merged = [...arr, ...arr2];
+function show(...args){ console.log(args); }
+
+// Optional Chaining & Nullish
+const team = { leader: { name: "Buddy" }};
+console.log(team.leader?.name ?? "No leader");
+
+// Async Iteration
+async function* asyncGen() {
+  yield "Hello"; yield "Async";
+}
+for await (let val of asyncGen()) console.log(val);
+
+// =======================================
+// 🧰 18. UTILITY FUNCTIONS (COMMON LOGIC)
+// =======================================
+
+// Debounce (concept): limits execution frequency
+// Throttle: limits execution rate
+// Deep Copy (concept): structuredClone(object)
+// JSON Deep Copy: JSON.parse(JSON.stringify(obj))
+// Flatten Arrays: arr.flat(Infinity)
+// Unique Values: [...new Set(arr)]
+
+// =======================================
+// 📈 19. PERFORMANCE & MEMORY
+// =======================================
+// Avoid global vars, clear timeouts, release event listeners
+// Use requestAnimationFrame for animations
+// Use Web Workers for heavy computation
+
+
+💬 🧠 Explanation Summary
+| Section   | Focus                  | Key Idea                              |
+| --------- | ---------------------- | ------------------------------------- |
+| **1–2**   | Core JS                | Variables, operators, coercion, logic |
+| **3–5**   | Control & Strings      | Loops, conditionals, string methods   |
+| **6–7**   | Numbers/Arrays         | Math, transformations, iteration      |
+| **8–9**   | Objects/Collections    | Object utilities, Set/Map operations  |
+| **10–12** | Async & JSON           | Promises, async/await, parsing        |
+| **13–15** | OOP & Modules          | Classes, inheritance, modularization  |
+| **16–17** | Advanced JS            | Closures, prototypes, ES6+ patterns   |
+| **18–19** | Utility + Optimization | Common logic + performance insights   |
+
+
+// ============================================================
+// 🧭 1) JAVASCRIPT EXECUTION MODEL
+// ============================================================
+//
+// JS is SINGLE-THREADED but ASYNCHRONOUS via EVENT LOOP.
+// Everything runs on one call stack, with asynchronous tasks
+// handled by Web APIs → Callback Queue → Event Loop → Stack.
+//
+// 🔹 Synchronous = executes line by line
+// 🔹 Asynchronous = executes via callback later
+//
+// Main players:
+//  - Call Stack (runs JS code)
+//  - Web APIs (browser or Node APIs e.g., setTimeout, fetch)
+//  - Callback Queue / Task Queue (macrotasks)
+//  - Microtask Queue (promises, MutationObserver)
+//  - Event Loop (decides when to push next task onto stack)
+//
+// ============================================================
+
+
+// ============================================================
+// 🧱 2) FUNCTION BASICS & ARROW FUNCTIONS
+// ============================================================
+
+// Normal Function Declaration
+function greet(name) {
+  return `Hello, ${name}`;
+}
+
+// Function Expression
+const greetUser = function(name) {
+  return `Welcome, ${name}`;
+};
+
+// Arrow Function
+const greetArrow = (name) => `Hi, ${name}`;
+
+// Arrow Function (multi-line body)
+const add = (a, b) => {
+  const sum = a + b;
+  return sum;
+};
+
+// 🔹 Arrow vs Regular Functions
+// - Arrow functions do NOT have their own 'this'
+// - 'this' is lexically bound to parent scope
+// - Cannot be used as constructors
+// - No 'arguments' object
+
+// Example
+const person = {
+  name: "Buddy",
+  normalFn: function() {
+    console.log("Normal:", this.name); // Buddy
+  },
+  arrowFn: () => {
+    console.log("Arrow:", this.name);  // undefined (lexical)
+  }
+};
+person.normalFn();
+person.arrowFn();
+
+// ============================================================
+// ⏱️ 3) CALLBACKS
+// ============================================================
+//
+// A callback is a function passed as an argument
+// to another function and executed later.
+//
+// Used heavily in asynchronous code before Promises existed.
+//
+
+function fetchData(callback) {
+  console.log("Fetching...");
+  setTimeout(() => {
+    console.log("✅ Data fetched!");
+    callback("Sample Data");
+  }, 1000);
+}
+
+function processData(data) {
+  console.log("Processing:", data);
+}
+
+fetchData(processData); // Callback hell pattern may arise
+
+// Callback Hell Example
+setTimeout(() => {
+  console.log("Task 1 done");
+  setTimeout(() => {
+    console.log("Task 2 done");
+    setTimeout(() => {
+      console.log("Task 3 done");
+    }, 1000);
+  }, 1000);
+}, 1000);
+
+// ============================================================
+// ⚡ 4) PROMISES
+// ============================================================
+//
+// Promise = an object representing a value that may be
+// available now, later, or never.
+//
+// States: PENDING → FULFILLED → REJECTED
+//
+// Use .then() for success, .catch() for errors, .finally() cleanup
+//
+
+const promise = new Promise((resolve, reject) => {
+  let success = true;
+  setTimeout(() => {
+    if (success) resolve("🎉 Success!");
+    else reject("❌ Failure!");
+  }, 1000);
+});
+
+promise
+  .then((res) => console.log("Then:", res))
+  .catch((err) => console.error("Catch:", err))
+  .finally(() => console.log("Done!"));
+
+// Promise Chaining
+new Promise((res) => res(5))
+  .then((n) => n * 2)
+  .then((n) => n + 10)
+  .then(console.log); // 20
+
+// ============================================================
+// ⚙️ 5) PROMISE STATIC METHODS
+// ============================================================
+//
+// Promise.all()       → waits for all to finish (fails fast)
+// Promise.allSettled()→ waits for all, returns status of each
+// Promise.race()      → returns first to settle (fulfilled or rejected)
+// Promise.any()       → returns first fulfilled (ignores rejects)
+//
+
+const p1 = new Promise((r) => setTimeout(() => r("🍎"), 1000));
+const p2 = new Promise((r) => setTimeout(() => r("🍌"), 2000));
+const p3 = new Promise((_, rej) => setTimeout(() => rej("💣 Error"), 1500));
+
+Promise.all([p1, p2]).then(console.log);           // ["🍎", "🍌"]
+Promise.allSettled([p1, p3]).then(console.log);    // [{status:"fulfilled",...}, {status:"rejected",...}]
+Promise.race([p1, p2, p3]).then(console.log);      // 🍎 (first resolved)
+Promise.any([p3, p2]).then(console.log).catch(console.error); // 🍌
+
+// ============================================================
+// 🧠 6) ASYNC / AWAIT
+// ============================================================
+//
+// async functions ALWAYS return a promise.
+// await pauses execution until a promise resolves/rejects.
+//
+
+function delay(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+async function loadData() {
+  try {
+    console.log("Loading...");
+    await delay(1000);
+    const result = await Promise.resolve("✅ Data loaded");
+    console.log(result);
+    return result;
+  } catch (err) {
+    console.error("Error:", err);
+  } finally {
+    console.log("Finished");
+  }
+}
+
+loadData();
+
+// Sequential vs Parallel Await
+async function sequentialExample() {
+  console.time("seq");
+  await delay(1000);
+  await delay(1000);
+  console.timeEnd("seq"); // ~2s
+}
+
+async function parallelExample() {
+  console.time("par");
+  await Promise.all([delay(1000), delay(1000)]);
+  console.timeEnd("par"); // ~1s
+}
+
+sequentialExample();
+parallelExample();
+
+// ============================================================
+// 🔁 7) EVENT LOOP & TASK QUEUES
+// ============================================================
+//
+// The Event Loop decides the execution order of async tasks.
+//
+// - Macrotasks: setTimeout, setInterval, setImmediate
+// - Microtasks: Promise callbacks, process.nextTick
+//
+// Microtasks always run BEFORE next Macrotask.
+//
+
+console.log("1");
+setTimeout(() => console.log("2 (timeout)"), 0);
+Promise.resolve().then(() => console.log("3 (promise)"));
+console.log("4");
+// Order: 1,4,3,2
+
+// ============================================================
+// 🧩 8) FETCH + ASYNC/AWAIT IN PRACTICE
+// ============================================================
+//
+// fetch() returns a promise that resolves to a Response object.
+//
+
+async function getUserData() {
+  try {
+    const res = await fetch("https://jsonplaceholder.typicode.com/users/1");
+    if (!res.ok) throw new Error("HTTP Error");
+    const data = await res.json();
+    console.log("User:", data.name);
+  } catch (err) {
+    console.error("❌", err.message);
+  }
+}
+
+getUserData();
+
+// ============================================================
+// ⚡ 9) COMBINING ASYNC PATTERNS (PRACTICAL FLOW)
+// ============================================================
+
+function getData(cb) {
+  setTimeout(() => cb("Callback Data"), 500);
+}
+
+// Convert Callback → Promise Wrapper
+function getDataPromise() {
+  return new Promise((resolve) => {
+    getData(resolve);
+  });
+}
+
+// Use async/await on top
+async function showData() {
+  const data = await getDataPromise();
+  console.log("✅ Received:", data);
+}
+showData();
+
+// ============================================================
+// 🧱 10) ERROR HANDLING IN ASYNC CODE
+// ============================================================
+
+// Catching rejected promises in async/await
+async function handleError() {
+  try {
+    const res = await Promise.reject("Oops!");
+    console.log(res);
+  } catch (err) {
+    console.error("Caught Error:", err);
+  }
+}
+handleError();
+
+// Catch errors globally (Node.js example)
+process.on("unhandledRejection", (err) => {
+  console.error("Global Unhandled Rejection:", err);
+});
+
+// ============================================================
+// 🧠 11) CUSTOM PROMISIFY FUNCTION (Convert Callback to Promise)
+// ============================================================
+
+function promisify(fn) {
+  return function(...args) {
+    return new Promise((resolve, reject) => {
+      fn(...args, (err, data) => {
+        if (err) reject(err);
+        else resolve(data);
+      });
+    });
+  };
+}
+
+// Example usage (Node style callback)
+function legacyApi(x, cb) {
+  setTimeout(() => cb(null, x * 2), 300);
+}
+const modernApi = promisify(legacyApi);
+modernApi(5).then(console.log); // 10
+
+// ============================================================
+// ⚙️ 12) REAL-WORLD ASYNC CHAIN FLOW
+// ============================================================
+
+async function fullFlow() {
+  console.log("🔹 Step 1: Fetch config");
+  await delay(500);
+  console.log("🔹 Step 2: Query database");
+  await delay(500);
+  console.log("🔹 Step 3: Generate report");
+  await delay(500);
+  console.log("✅ Done!");
+}
+fullFlow();
+
+// ============================================================
+// 🧩 13) QUICK SUMMARY TABLE
+// ============================================================
+//
+// ┌─────────────────────┬────────────────────────────────────────────┐
+// │ Feature             │ Description / Key Notes                   │
+// ├─────────────────────┼────────────────────────────────────────────┤
+// │ Callback            │ Function passed & executed later           │
+// │ Promise             │ Value placeholder for async operation      │
+// │ async/await         │ Syntactic sugar over Promises              │
+// │ Arrow Function      │ Lexical `this`, concise function syntax    │
+// │ Event Loop          │ Controls task scheduling                   │
+// │ Microtask Queue     │ Promises, runs before next macrotask       │
+// │ Macrotask Queue     │ setTimeout, DOM events, etc.               │
+// │ Promise.all         │ Wait all (fails fast)                      │
+// │ Promise.allSettled  │ Wait all (never fails)                     │
+// │ Promise.race        │ First settle (resolve/reject)              │
+// │ Promise.any         │ First fulfill (ignore rejects)             │
+// │ try/catch/finally   │ Error & cleanup handling                   │
+// └─────────────────────┴────────────────────────────────────────────┘
